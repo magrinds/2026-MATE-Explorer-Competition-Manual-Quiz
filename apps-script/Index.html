@@ -1,0 +1,423 @@
+<!doctype html>
+<html>
+  <head>
+    <base target="_top" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      :root {
+        --bg: #0b1220;
+        --card: #121a2a;
+        --muted: #9fb1d1;
+        --text: #e8eefc;
+        --accent: #60a5fa;
+        --good: #34d399;
+        --bad: #fb7185;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+        background: linear-gradient(180deg, #070b14, var(--bg));
+        color: var(--text);
+      }
+      .wrap { max-width: 980px; margin: 0 auto; padding: 24px; }
+      .title { font-size: 22px; font-weight: 700; margin: 4px 0 18px; }
+      .card {
+        background: rgba(18, 26, 42, 0.9);
+        border: 1px solid rgba(96, 165, 250, 0.18);
+        border-radius: 14px;
+        padding: 18px;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+      }
+      .row { display: flex; gap: 14px; flex-wrap: wrap; }
+      label { display: block; font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+      input[type="text"], textarea {
+        width: 100%;
+        background: rgba(255, 255, 255, 0.06);
+        color: var(--text);
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        border-radius: 10px;
+        padding: 10px 12px;
+        outline: none;
+      }
+      textarea { min-height: 92px; resize: vertical; }
+      .btn {
+        background: var(--accent);
+        color: #06111f;
+        border: none;
+        border-radius: 10px;
+        padding: 10px 14px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+      .btn.secondary {
+        background: rgba(255, 255, 255, 0.1);
+        color: var(--text);
+        border: 1px solid rgba(255, 255, 255, 0.16);
+      }
+      .btn.danger {
+        background: rgba(251, 113, 133, 0.2);
+        color: var(--text);
+        border: 1px solid rgba(251, 113, 133, 0.35);
+      }
+      .btn:disabled { opacity: 0.55; cursor: not-allowed; }
+      .hidden { display: none !important; }
+      .meta { color: var(--muted); font-size: 13px; }
+      .progress {
+        height: 10px;
+        width: 100%;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.08);
+        overflow: hidden;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+      }
+      .progress > div {
+        height: 100%;
+        width: 0%;
+        background: linear-gradient(90deg, rgba(96, 165, 250, 0.75), rgba(52, 211, 153, 0.75));
+      }
+      .qcat {
+        display: inline-block;
+        font-size: 11px;
+        color: var(--muted);
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        padding: 3px 8px;
+        border-radius: 999px;
+      }
+      .qprompt { font-size: 18px; margin: 10px 0 10px; line-height: 1.35; }
+      .choices { display: grid; gap: 8px; margin: 10px 0 12px; }
+      .choice {
+        display: flex;
+        gap: 10px;
+        align-items: flex-start;
+        padding: 10px 12px;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.05);
+        cursor: pointer;
+      }
+      .choice input { margin-top: 3px; }
+      .feedback {
+        margin-top: 10px;
+        padding: 10px 12px;
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.04);
+      }
+      .feedback.good { border-color: rgba(52, 211, 153, 0.35); }
+      .feedback.bad { border-color: rgba(251, 113, 133, 0.35); }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div class="title" id="appTitle">Quiz</div>
+
+      <div class="card" id="setupCard">
+        <div class="row">
+          <div style="flex: 1 1 260px">
+            <label for="studentName">Student name</label>
+            <input id="studentName" type="text" autocomplete="name" />
+          </div>
+          <div style="flex: 2 1 420px">
+            <label for="workDesc">What are you working on today?</label>
+            <textarea id="workDesc"></textarea>
+          </div>
+        </div>
+        <div style="display: flex; gap: 10px; margin-top: 14px; align-items: center">
+          <button class="btn" id="startBtn">Start quiz</button>
+          <button class="btn secondary hidden" id="resumeBtn">Resume saved attempt</button>
+          <div class="meta" id="setupMeta"></div>
+        </div>
+      </div>
+
+      <div class="card hidden" id="quizCard">
+        <div class="row" style="justify-content: space-between; align-items: center">
+          <div class="meta" id="statusLine"></div>
+          <div style="display: flex; gap: 10px">
+            <button class="btn secondary" id="restartBtn">New attempt</button>
+            <button class="btn danger" id="quitBtn">Quit &amp; save</button>
+          </div>
+        </div>
+
+        <div style="margin: 12px 0 10px">
+          <div class="progress"><div id="progressBar"></div></div>
+          <div class="meta" style="margin-top: 8px" id="scoreLine"></div>
+        </div>
+
+        <div id="questionArea">
+          <div class="qcat" id="qCategory"></div>
+          <div class="qprompt" id="qPrompt"></div>
+
+          <div class="choices hidden" id="choices"></div>
+
+          <div class="hidden" id="shortAnswerWrap">
+            <label for="shortAnswer">Your answer</label>
+            <textarea id="shortAnswer"></textarea>
+          </div>
+
+          <div style="display: flex; gap: 10px; margin-top: 12px; align-items: center">
+            <button class="btn" id="submitBtn">Submit answer</button>
+            <button class="btn secondary hidden" id="nextBtn">Next</button>
+            <div class="meta" id="submitMeta"></div>
+          </div>
+
+          <div class="feedback hidden" id="feedback"></div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const $ = (id) => document.getElementById(id);
+      const storageKey = "mateQuizAttemptId";
+
+      let config = null;
+      let attempt = null;
+      let currentIndex = 0;
+
+      function setMeta(el, text) {
+        el.textContent = text || "";
+      }
+      function show(el) {
+        el.classList.remove("hidden");
+      }
+      function hide(el) {
+        el.classList.add("hidden");
+      }
+
+      function escapeHtml(str) {
+        return String(str)
+          .replaceAll("&", "&amp;")
+          .replaceAll("<", "&lt;")
+          .replaceAll(">", "&gt;")
+          .replaceAll('"', "&quot;")
+          .replaceAll("'", "&#039;");
+      }
+
+      function renderCounts(counts) {
+        const pct = (counts.percentCorrect ?? 0).toFixed(1);
+        $("scoreLine").textContent =
+          `Answered: ${counts.answered}/${counts.totalQuestions} · ` +
+          `Correct: ${counts.correct}/${counts.gradedAnswered} · %: ${pct}`;
+
+        $("statusLine").textContent =
+          `${attempt.studentName} · Attempt ${attempt.attemptId.slice(0, 8)}…`;
+
+        const pctDone = Math.round((counts.answered / counts.totalQuestions) * 100);
+        $("progressBar").style.width = `${pctDone}%`;
+      }
+
+      function renderQuestion() {
+        const q = attempt.questions[currentIndex];
+        if (!q) return;
+
+        $("qCategory").textContent = q.category.replaceAll("_", " ");
+        $("qPrompt").textContent = q.prompt;
+        hide($("feedback"));
+        setMeta($("submitMeta"), "");
+        hide($("nextBtn"));
+        show($("submitBtn"));
+
+        if (q.type === "short_answer") {
+          hide($("choices"));
+          show($("shortAnswerWrap"));
+          $("shortAnswer").value = "";
+          return;
+        }
+
+        hide($("shortAnswerWrap"));
+        show($("choices"));
+        $("choices").innerHTML = "";
+
+        q.choices.forEach((choiceText, idx) => {
+          const inputId = `c_${q.id}_${idx}`;
+          const label = document.createElement("label");
+          label.className = "choice";
+          label.htmlFor = inputId;
+          label.innerHTML =
+            `<input type="radio" name="choice" id="${inputId}" value="${idx}">` +
+            `<div>${escapeHtml(choiceText)}</div>`;
+          $("choices").appendChild(label);
+        });
+      }
+
+      function getResponseForCurrentQuestion() {
+        const q = attempt.questions[currentIndex];
+        if (q.type === "short_answer") return $("shortAnswer").value;
+        const checked = document.querySelector("input[name='choice']:checked");
+        return checked ? checked.value : null;
+      }
+
+      function setFeedback(kind, html) {
+        const el = $("feedback");
+        el.className = `feedback ${kind || ""}`;
+        el.innerHTML = html;
+        show(el);
+      }
+
+      function startNewAttempt() {
+        const name = $("studentName").value.trim();
+        const desc = $("workDesc").value || "";
+        if (!name) {
+          setMeta($("setupMeta"), "Please enter a student name.");
+          return;
+        }
+
+        $("startBtn").disabled = true;
+        setMeta($("setupMeta"), "Starting…");
+
+        google.script.run
+          .withSuccessHandler((a) => {
+            attempt = a;
+            localStorage.setItem(storageKey, a.attemptId);
+            currentIndex = a.counts.answered || 0;
+            hide($("setupCard"));
+            show($("quizCard"));
+            renderCounts(a.counts);
+            renderQuestion();
+            $("startBtn").disabled = false;
+            setMeta($("setupMeta"), "");
+          })
+          .withFailureHandler((e) => {
+            $("startBtn").disabled = false;
+            setMeta($("setupMeta"), e.message || String(e));
+          })
+          .startAttempt(name, desc);
+      }
+
+      function resumeSavedAttempt() {
+        const attemptId = localStorage.getItem(storageKey);
+        if (!attemptId) return;
+
+        $("resumeBtn").disabled = true;
+        setMeta($("setupMeta"), "Resuming…");
+
+        google.script.run
+          .withSuccessHandler((a) => {
+            attempt = a;
+            currentIndex = a.counts.answered || 0;
+            hide($("setupCard"));
+            show($("quizCard"));
+            renderCounts(a.counts);
+            renderQuestion();
+            $("resumeBtn").disabled = false;
+            setMeta($("setupMeta"), "");
+          })
+          .withFailureHandler((e) => {
+            $("resumeBtn").disabled = false;
+            setMeta($("setupMeta"), e.message || String(e));
+          })
+          .resumeAttempt(attemptId);
+      }
+
+      function submitCurrentAnswer() {
+        const q = attempt.questions[currentIndex];
+        const resp = getResponseForCurrentQuestion();
+        if (resp === null || resp === undefined || resp === "") {
+          setMeta($("submitMeta"), "Select or enter an answer first.");
+          return;
+        }
+
+        $("submitBtn").disabled = true;
+        setMeta($("submitMeta"), "Saving…");
+
+        google.script.run
+          .withSuccessHandler((r) => {
+            attempt.counts = r.counts;
+            renderCounts(r.counts);
+
+            const kind = r.graded ? (r.isCorrect ? "good" : "bad") : "";
+            const main = r.graded
+              ? r.isCorrect
+                ? "Correct."
+                : `Incorrect. Correct answer: <span class="mono">${escapeHtml(r.correctAnswerText)}</span>`
+              : "Saved (not graded).";
+            const extra = r.explanation
+              ? `<div class="meta" style="margin-top:6px">${escapeHtml(r.explanation)}</div>`
+              : "";
+
+            setFeedback(kind, main + extra);
+            hide($("submitBtn"));
+            show($("nextBtn"));
+            setMeta($("submitMeta"), "");
+            $("submitBtn").disabled = false;
+          })
+          .withFailureHandler((e) => {
+            $("submitBtn").disabled = false;
+            setMeta($("submitMeta"), e.message || String(e));
+          })
+          .submitAnswer(attempt.attemptId, q.id, resp);
+      }
+
+      function nextQuestion() {
+        currentIndex += 1;
+        if (currentIndex >= attempt.questions.length) {
+          finalize("completed");
+          return;
+        }
+        renderQuestion();
+      }
+
+      function finalize(status) {
+        $("quitBtn").disabled = true;
+        $("restartBtn").disabled = true;
+        setMeta($("submitMeta"), "Finalizing…");
+
+        google.script.run
+          .withSuccessHandler((r) => {
+            attempt.counts = r.counts;
+            renderCounts(r.counts);
+            setMeta(
+              $("submitMeta"),
+              status === "completed"
+                ? "Completed. You can start a new attempt."
+                : "Saved. You can start a new attempt.",
+            );
+            localStorage.removeItem(storageKey);
+            hide($("nextBtn"));
+            hide($("submitBtn"));
+            $("quitBtn").disabled = false;
+            $("restartBtn").disabled = false;
+          })
+          .withFailureHandler((e) => {
+            $("quitBtn").disabled = false;
+            $("restartBtn").disabled = false;
+            setMeta($("submitMeta"), e.message || String(e));
+          })
+          .finalizeAttempt(attempt.attemptId, status);
+      }
+
+      function restart() {
+        localStorage.removeItem(storageKey);
+        attempt = null;
+        currentIndex = 0;
+        hide($("quizCard"));
+        show($("setupCard"));
+        setMeta($("setupMeta"), "");
+        hide($("resumeBtn"));
+      }
+
+      function init() {
+        google.script.run
+          .withSuccessHandler((c) => {
+            config = c;
+            $("appTitle").textContent = c.title;
+            setMeta($("setupMeta"), `Quiz length: ${c.quizLength} questions.`);
+          })
+          .getAppConfig();
+
+        $("startBtn").addEventListener("click", startNewAttempt);
+        $("resumeBtn").addEventListener("click", resumeSavedAttempt);
+        $("submitBtn").addEventListener("click", submitCurrentAnswer);
+        $("nextBtn").addEventListener("click", nextQuestion);
+        $("quitBtn").addEventListener("click", () => finalize("quit"));
+        $("restartBtn").addEventListener("click", restart);
+
+        if (localStorage.getItem(storageKey)) show($("resumeBtn"));
+      }
+
+      init();
+    </script>
+  </body>
+</html>
+
