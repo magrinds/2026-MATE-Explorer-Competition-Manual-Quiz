@@ -1,4 +1,5 @@
 const APP_TITLE = "2026 MATE ROV Explorer Manual Quiz";
+const APP_VERSION = "1.0.0";
 
 const DEFAULT_RESULTS_SPREADSHEET_ID = "1hNJlBLBhX546lmGQaiVgdS9dtMAqm-RUj-OdmkxnBRQ";
 const DEFAULT_ANSWERLOG_SPREADSHEET_ID = "170CwUljmhNDYFoxl2Q9zueiSlejYnHPAyiJsmwA9JQU";
@@ -19,6 +20,7 @@ function getAppConfig() {
     title: APP_TITLE,
     quizLength: QUIZ_LENGTH,
     categoryTargets: getCategoryTargets_(),
+    version: APP_VERSION,
   };
 }
 

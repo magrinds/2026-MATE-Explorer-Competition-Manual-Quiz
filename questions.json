@@ -971,5 +971,4297 @@
     "correctIndex": 0,
     "graded": true,
     "explanation": "NRD-001"
+  },
+  {
+    "id": "GEN-001",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "What is the theme of the 2026 MATE ROV Competition?",
+    "choices": [
+      "Pushing Performance: Science, Technology, & Discovery in Harsh Environments",
+      "Deep Sea Exploration and Discovery",
+      "Coastal Monitoring and Conservation",
+      "Arctic Research and Development"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p2"
+  },
+  {
+    "id": "GEN-002",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "Where is the 2026 MATE World Championship being held?",
+    "choices": [
+      "St. John's, Newfoundland and Labrador, Canada",
+      "Long Beach, California, USA",
+      "Seattle, Washington, USA",
+      "Halifax, Nova Scotia, Canada"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p11"
+  },
+  {
+    "id": "GEN-003",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "What institution houses the world's largest flume tank?",
+    "choices": [
+      "Marine Institute of Memorial University",
+      "National Research Council Canada",
+      "Woods Hole Oceanographic Institution",
+      "Scripps Institution of Oceanography"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p11"
+  },
+  {
+    "id": "GEN-004",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "How many attempts do teams get at each product demonstration task at the World Championship?",
+    "choices": [
+      "One attempt",
+      "Two attempts",
+      "Three attempts",
+      "Unlimited attempts"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p8"
+  },
+  {
+    "id": "GEN-005",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "How long is the setup time before each product demonstration?",
+    "choices": [
+      "5 minutes",
+      "10 minutes",
+      "3 minutes",
+      "15 minutes"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p9"
+  },
+  {
+    "id": "GEN-006",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "How long is the product demonstration period?",
+    "choices": [
+      "15 minutes",
+      "20 minutes",
+      "10 minutes",
+      "30 minutes"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p9"
+  },
+  {
+    "id": "GEN-007",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "How long is the demobilization period?",
+    "choices": [
+      "5 minutes",
+      "10 minutes",
+      "3 minutes",
+      "15 minutes"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p9"
+  },
+  {
+    "id": "GEN-008",
+    "category": "general",
+    "type": "true_false",
+    "prompt": "The MATE Floats mission is awarded a time bonus for early completion.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p10"
+  },
+  {
+    "id": "GEN-009",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "How far from the pool edge will the product demonstration station table be located?",
+    "choices": [
+      "Within 3 meters",
+      "Within 5 meters",
+      "Within 1 meter",
+      "Within 10 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-003E"
+  },
+  {
+    "id": "GEN-010",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "What is required for the time bonus to be awarded?",
+    "choices": [
+      "Complete all tasks, return ROV to surface under its own power touching the side, and physically touch the vehicle",
+      "Complete at least half the tasks",
+      "Return the ROV to the surface",
+      "Complete tasks in order"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p10"
+  },
+  {
+    "id": "VEN-001",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What three unique venues will be used at the 2026 World Championship?",
+    "choices": [
+      "Ice tank, wave tank (offshore engineering basin), and flume tank",
+      "Swimming pool, ice tank, and wave pool",
+      "Flume tank, diving pool, and wave pool",
+      "Ice tank, diving pool, and test tank"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p8"
+  },
+  {
+    "id": "VEN-002",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What are the dimensions of the NRC's ice tank?",
+    "choices": [
+      "90 meters long, 12 meters wide, 3 meters deep",
+      "60 meters long, 10 meters wide, 4 meters deep",
+      "100 meters long, 15 meters wide, 5 meters deep",
+      "50 meters long, 8 meters wide, 2 meters deep"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p21"
+  },
+  {
+    "id": "VEN-003",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "At what rate can the ice tank grow ice?",
+    "choices": [
+      "2.5 millimeters per hour",
+      "5 millimeters per hour",
+      "1 millimeter per hour",
+      "10 millimeters per hour"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p21"
+  },
+  {
+    "id": "VEN-004",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What is the water velocity range in the Flume Tank?",
+    "choices": [
+      "0-1 meters per second",
+      "0-2 meters per second",
+      "0.5-1.5 meters per second",
+      "0-0.5 meters per second"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p11"
+  },
+  {
+    "id": "VEN-005",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "How thick will the ice sheet be for the float task?",
+    "choices": [
+      "Between 1 cm and 5 cm",
+      "Between 5 cm and 10 cm",
+      "Between 10 cm and 15 cm",
+      "Less than 1 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "VEN-006",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What is the approximate specific gravity of the EGADS solution?",
+    "choices": [
+      "1.025",
+      "1.000",
+      "1.050",
+      "0.998"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "VEN-007",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What size is the hole cut into the ice sheet for float deployment?",
+    "choices": [
+      "1 meter x 1 meter",
+      "2 meters x 2 meters",
+      "0.5 meter x 0.5 meter",
+      "1.5 meters x 1.5 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "VEN-008",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What is EGADS (the ice tank solution)?",
+    "choices": [
+      "Ethylene glycol, aliphatic detergent, and sugar",
+      "Ethanol, glycerin, and salt",
+      "Ethylene, glucose, and sodium",
+      "Ethanol, glycol, and detergent"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "VEN-009",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "Which tasks take place in the Flume Tank at Worlds?",
+    "choices": [
+      "Task 1 (coral garden) and Task 2 (SmartAtlantic - crabs, iceberg)",
+      "Task 3 (wind power) and Task 4 (float)",
+      "All four tasks",
+      "Only Task 1"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27, p34"
+  },
+  {
+    "id": "VEN-010",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "Which task takes place in the Ice Tank at Worlds?",
+    "choices": [
+      "Task 4 (MATE Floats Under the Ice)",
+      "Task 1 (coral garden)",
+      "Task 2 (SmartAtlantic)",
+      "Task 3 (wind power)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p48"
+  },
+  {
+    "id": "T1-001",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many basket stars must be collected in Task 1?",
+    "choices": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-002",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many coral species must be collected in Task 1?",
+    "choices": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-003",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What are basket stars simulated by in the competition?",
+    "choices": [
+      "O-balls with a 1/2-inch PVC base",
+      "Tennis balls with a steel base",
+      "Foam balls with a weighted base",
+      "Plastic spheres with magnets"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T1-004",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum weight of basket stars in water?",
+    "choices": [
+      "Less than 15 Newtons",
+      "Less than 10 Newtons",
+      "Less than 20 Newtons",
+      "Less than 25 Newtons"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T1-005",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What defines 'collecting coral by the substrate'?",
+    "choices": [
+      "Only touching the 2-inch end cap or PVC pipe, not the chenille pipe cleaners",
+      "Grabbing any part of the coral",
+      "Using a net to scoop the coral",
+      "Touching only the pipe cleaners"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T1-006",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many targets (colored squares) are on the coral garden for 3D modeling?",
+    "choices": [
+      "Eight",
+      "Four",
+      "Six",
+      "Ten"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T1-007",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What size are the colored square targets on the coral garden?",
+    "choices": [
+      "10 cm x 10 cm",
+      "5 cm x 5 cm",
+      "15 cm x 15 cm",
+      "20 cm x 20 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T1-008",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What is the acceptable measurement tolerance for the coral garden length and height?",
+    "choices": [
+      "Within 5 cm",
+      "Within 10 cm",
+      "Within 2 cm",
+      "Within 1 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-009",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What is the length range of the coral garden?",
+    "choices": [
+      "Between 1 meter and 2.5 meters",
+      "Between 0.5 meter and 1.5 meters",
+      "Between 2 meters and 3 meters",
+      "Exactly 2 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T1-010",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How long must companies maintain position over the coral garden at Worlds?",
+    "choices": [
+      "30 seconds",
+      "60 seconds",
+      "15 seconds",
+      "45 seconds"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p32"
+  },
+  {
+    "id": "T1-011",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What color is the inner coral garden transect area at Worlds painted?",
+    "choices": [
+      "Blue",
+      "Yellow",
+      "Red",
+      "Orange"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p31-32"
+  },
+  {
+    "id": "T1-012",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What color is the outer boundary of the transect area at Worlds painted?",
+    "choices": [
+      "Red",
+      "Blue",
+      "Yellow",
+      "Black"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p31-32"
+  },
+  {
+    "id": "T1-013",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What is the size of the blue square transect area at Worlds?",
+    "choices": [
+      "50 cm",
+      "100 cm",
+      "25 cm",
+      "75 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p31"
+  },
+  {
+    "id": "T1-014",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What defines successful position maintenance over the coral garden?",
+    "choices": [
+      "Entire blue square visible in video, no portion of red square visible, for 30 consecutive seconds",
+      "Any part of the blue square visible for 30 seconds",
+      "ROV stationary for 30 seconds",
+      "Blue and red squares both visible for 30 seconds"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p32"
+  },
+  {
+    "id": "T1-015",
+    "category": "task1_coral",
+    "type": "true_false",
+    "prompt": "Companies are permitted to place an object of known dimensions near the coral garden to assist in measurements.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p29"
+  },
+  {
+    "id": "T1-016",
+    "category": "task1_coral",
+    "type": "true_false",
+    "prompt": "An object of known dimensions left in the pool and not under control of the ROV counts as debris.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p29"
+  },
+  {
+    "id": "T1-017",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What method can be used to autonomously create a 3D model of the coral garden?",
+    "choices": [
+      "Photogrammetry",
+      "Sonar scanning",
+      "Laser scanning",
+      "Manual measurement only"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-018",
+    "category": "task1_coral",
+    "type": "true_false",
+    "prompt": "Image transfer from ROV to computer for photogrammetry must be done autonomously.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p29"
+  },
+  {
+    "id": "T1-019",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "At regional competitions, how long is the transect area rectangle?",
+    "choices": [
+      "3 meters long by 0.5 meters wide",
+      "2 meters long by 1 meter wide",
+      "4 meters long by 0.5 meters wide",
+      "1 meter long by 0.5 meters wide"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p32"
+  },
+  {
+    "id": "T1-020",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What is the approximate width of the coral garden?",
+    "choices": [
+      "Approximately 36 cm",
+      "Approximately 50 cm",
+      "Approximately 25 cm",
+      "Approximately 100 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T2-001",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What invasive species must be counted in Task 2?",
+    "choices": [
+      "European Green crabs",
+      "Asian shore crabs",
+      "Chinese mitten crabs",
+      "Japanese spider crabs"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p33"
+  },
+  {
+    "id": "T2-002",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What two native crab species are included with the green crabs?",
+    "choices": [
+      "Rock crabs and Jonah crabs",
+      "Dungeness crabs and Blue crabs",
+      "Stone crabs and King crabs",
+      "Snow crabs and Spider crabs"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p35"
+  },
+  {
+    "id": "T2-003",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What size is the corrugated plastic sheet with crab images?",
+    "choices": [
+      "50 cm x 50 cm",
+      "30 cm x 30 cm",
+      "100 cm x 100 cm",
+      "25 cm x 25 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p34"
+  },
+  {
+    "id": "T2-004",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What defines successful image recognition identification of green crabs?",
+    "choices": [
+      "Each crab has a bounding box around it and total count displayed on screen",
+      "Just counting the crabs verbally",
+      "Taking a photo of the crabs",
+      "Circling crabs on a paper printout"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p35"
+  },
+  {
+    "id": "T2-005",
+    "category": "task2_smartatlantic",
+    "type": "true_false",
+    "prompt": "Rock crabs and Jonah crabs should have bounding boxes when using image recognition.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p35"
+  },
+  {
+    "id": "T2-006",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many chances do companies have to report the correct number of green crabs?",
+    "choices": [
+      "One chance",
+      "Two chances",
+      "Three chances",
+      "Unlimited chances"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p35-36"
+  },
+  {
+    "id": "T2-007",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many survey points are on the iceberg perimeter?",
+    "choices": [
+      "Five",
+      "Four",
+      "Six",
+      "Three"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p33-34"
+  },
+  {
+    "id": "T2-008",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How deep are the iceberg perimeter numbers below the surface?",
+    "choices": [
+      "15 cm",
+      "10 cm",
+      "20 cm",
+      "25 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p36"
+  },
+  {
+    "id": "T2-009",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What range is the iceberg keel length?",
+    "choices": [
+      "Between 0.5 meters and 1.5 meters",
+      "Between 1 meter and 2 meters",
+      "Between 0.3 meters and 1 meter",
+      "Between 2 meters and 3 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p36"
+  },
+  {
+    "id": "T2-010",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What is the tolerance for measuring iceberg keel depth for full points?",
+    "choices": [
+      "Within 5 cm",
+      "Within 10 cm",
+      "Within 2 cm",
+      "Within 15 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p34"
+  },
+  {
+    "id": "T2-011",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What threat level is assigned if an iceberg passes more than 10 nautical miles from a platform?",
+    "choices": [
+      "Green",
+      "Yellow",
+      "Red",
+      "Orange"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p38"
+  },
+  {
+    "id": "T2-012",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What threat level is assigned if an iceberg passes between 5 and 10 nautical miles from a platform?",
+    "choices": [
+      "Yellow",
+      "Green",
+      "Red",
+      "Orange"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p38"
+  },
+  {
+    "id": "T2-013",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What threat level is assigned if an iceberg passes less than 5 nautical miles from a platform?",
+    "choices": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Orange"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p38"
+  },
+  {
+    "id": "T2-014",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many oil platforms must be evaluated for iceberg threat level?",
+    "choices": [
+      "Four",
+      "Three",
+      "Five",
+      "Two"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p37"
+  },
+  {
+    "id": "T2-015",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What are the names of the four offshore oil platforms?",
+    "choices": [
+      "Hibernia, Sea Rose, Terra Nova, and Hebron",
+      "Atlantic, Pacific, Arctic, and Southern",
+      "North Star, South Star, East Star, and West Star",
+      "Alpha, Beta, Gamma, and Delta"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p37"
+  },
+  {
+    "id": "T2-016",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What type of U-bolt is on the buoy anchor lid?",
+    "choices": [
+      "#310 U-bolt",
+      "#200 U-bolt",
+      "#500 U-bolt",
+      "#100 U-bolt"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p39"
+  },
+  {
+    "id": "T2-017",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What defines a 'secure connection' for attaching recovery line to U-bolt?",
+    "choices": [
+      "The attachment mechanism completely encompasses the U-bolt (full 360 degrees)",
+      "Any hook through the U-bolt",
+      "A clip touching the U-bolt",
+      "Rope wrapped around the U-bolt"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p39"
+  },
+  {
+    "id": "T2-018",
+    "category": "task2_smartatlantic",
+    "type": "true_false",
+    "prompt": "The recovery line may be loose in the pool before attaching to the U-bolt.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p40"
+  },
+  {
+    "id": "T2-019",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum weight of the lobster pot in water?",
+    "choices": [
+      "Less than 20 Newtons",
+      "Less than 15 Newtons",
+      "Less than 10 Newtons",
+      "Less than 25 Newtons"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p39"
+  },
+  {
+    "id": "T2-020",
+    "category": "task2_smartatlantic",
+    "type": "true_false",
+    "prompt": "Companies may drag the lobster pot across the bottom by pulling on the rope or buoy.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p39"
+  },
+  {
+    "id": "T2-021",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum weight of the eDNA sensor in water?",
+    "choices": [
+      "Less than 10 Newtons",
+      "Less than 15 Newtons",
+      "Less than 20 Newtons",
+      "Less than 5 Newtons"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p40"
+  },
+  {
+    "id": "T2-022",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What color is the designated area for the eDNA sensor painted?",
+    "choices": [
+      "Yellow",
+      "Blue",
+      "Orange",
+      "Red"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p40"
+  },
+  {
+    "id": "T2-023",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What size is the designated area for the eDNA sensor?",
+    "choices": [
+      "50 cm square",
+      "30 cm square",
+      "100 cm square",
+      "25 cm square"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p40"
+  },
+  {
+    "id": "T2-024",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many times must the camera biofouling inner sheet be rotated?",
+    "choices": [
+      "Three times around",
+      "Two times around",
+      "One time around",
+      "Four times around"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p42"
+  },
+  {
+    "id": "T2-025",
+    "category": "task2_smartatlantic",
+    "type": "true_false",
+    "prompt": "The old eDNA sensor must be recovered before the new one can be installed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p41"
+  },
+  {
+    "id": "T3-001",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "What color is the PVC pipe at the bottom of the micropile designated location?",
+    "choices": [
+      "Orange",
+      "Yellow",
+      "Blue",
+      "Red"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T3-002",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "What material is the bubble curtain device constructed from?",
+    "choices": [
+      "1/2-inch PEX tubing and rope",
+      "PVC pipe and wire",
+      "Rubber hose and chain",
+      "Flexible plastic and weights"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T3-003",
+    "category": "task3_windpower",
+    "type": "true_false",
+    "prompt": "The bubble curtain must be placed before the micropile is installed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T3-004",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How is the micropile lowered from the surface?",
+    "choices": [
+      "By hand by company members at the side of the pool",
+      "By the ROV carrying it down",
+      "Using a mechanical winch",
+      "Dropped from the surface"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p44"
+  },
+  {
+    "id": "T3-005",
+    "category": "task3_windpower",
+    "type": "true_false",
+    "prompt": "The ROV may touch the micropile during installation guidance.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p44"
+  },
+  {
+    "id": "T3-006",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How long is the surface PVC pipe used to extend reach for micropile guidance?",
+    "choices": [
+      "3.1 meters",
+      "2 meters",
+      "4 meters",
+      "5 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p44"
+  },
+  {
+    "id": "T3-007",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "Within what distance of the side of the pool will the micropile designated location be?",
+    "choices": [
+      "Within 2 meters",
+      "Within 3 meters",
+      "Within 1 meter",
+      "Within 5 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p44"
+  },
+  {
+    "id": "T3-008",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How does the pilot guide the micropile installation?",
+    "choices": [
+      "Using ROV camera view to provide verbal instructions to poolside members",
+      "By physically touching the micropile with the ROV",
+      "By remote control of the rope",
+      "By sonar guidance"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p44"
+  },
+  {
+    "id": "T3-009",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How far from the micropile is the waypoint located?",
+    "choices": [
+      "Approximately 40 cm",
+      "Approximately 20 cm",
+      "Approximately 60 cm",
+      "Approximately 100 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p45"
+  },
+  {
+    "id": "T3-010",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How long is the wire cable connecting the wind farm platform to the power connector?",
+    "choices": [
+      "4 meters",
+      "2 meters",
+      "3 meters",
+      "5 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p45"
+  },
+  {
+    "id": "T3-011",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "What type of fastening is used for the power connector in the port?",
+    "choices": [
+      "Velcro (hooks and loops)",
+      "Magnets",
+      "Snap clips",
+      "Screws"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p46"
+  },
+  {
+    "id": "T3-012",
+    "category": "task3_windpower",
+    "type": "true_false",
+    "prompt": "The oil platform port cover is considered debris and must be recovered or under ROV control.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p46"
+  },
+  {
+    "id": "T3-013",
+    "category": "task3_windpower",
+    "type": "true_false",
+    "prompt": "The power cable must remain inside the waypoint for the entire product demonstration.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p45"
+  },
+  {
+    "id": "T3-014",
+    "category": "task3_windpower",
+    "type": "true_false",
+    "prompt": "The power connector must remain installed in the port for the entire product demonstration.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p46"
+  },
+  {
+    "id": "T3-015",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "What is the carrying mechanism for the power connector?",
+    "choices": [
+      "A screw hook",
+      "A rope loop",
+      "A magnetic attachment",
+      "A clip"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p45"
+  },
+  {
+    "id": "T4-001",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What two depths must the float maintain during a vertical profile?",
+    "choices": [
+      "2.5 meters and 40 cm",
+      "3 meters and 50 cm",
+      "2 meters and 30 cm",
+      "4 meters and 1 meter"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p47"
+  },
+  {
+    "id": "T4-002",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How long must the float maintain each depth?",
+    "choices": [
+      "30 seconds",
+      "60 seconds",
+      "15 seconds",
+      "45 seconds"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p47"
+  },
+  {
+    "id": "T4-003",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What is the depth tolerance for the 2.5 meter hold?",
+    "choices": [
+      "+/- 33 cm (2.17m to 2.83m)",
+      "+/- 25 cm",
+      "+/- 50 cm",
+      "+/- 10 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49-50"
+  },
+  {
+    "id": "T4-004",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What is the depth tolerance for the 40 cm hold?",
+    "choices": [
+      "+/- 33 cm (7 cm to 73 cm)",
+      "+/- 25 cm",
+      "+/- 10 cm",
+      "+/- 50 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p50-51"
+  },
+  {
+    "id": "T4-005",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How many vertical profiles must the float complete?",
+    "choices": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p47"
+  },
+  {
+    "id": "T4-006",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What must the float use to change depth?",
+    "choices": [
+      "A buoyancy engine",
+      "Thrusters",
+      "Propellers",
+      "Jet propulsion"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p48"
+  },
+  {
+    "id": "T4-007",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What is the definition of a buoyancy engine?",
+    "choices": [
+      "Moves fluid from inside to outside the float, displacing water and changing density",
+      "A propeller system",
+      "A jet of water",
+      "A weight drop system"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p48"
+  },
+  {
+    "id": "T4-008",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "Using motors as thrusters to directly move the float is considered a buoyancy engine.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p48"
+  },
+  {
+    "id": "T4-009",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum height of the float?",
+    "choices": [
+      "Less than 1 meter",
+      "Less than 0.5 meter",
+      "Less than 1.5 meters",
+      "Less than 2 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p53"
+  },
+  {
+    "id": "T4-010",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum diameter/width of the float?",
+    "choices": [
+      "Less than 18 cm",
+      "Less than 25 cm",
+      "Less than 15 cm",
+      "Less than 30 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p53"
+  },
+  {
+    "id": "T4-011",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How often must the float transmit data packets?",
+    "choices": [
+      "Every 5 seconds",
+      "Every 10 seconds",
+      "Every 2 seconds",
+      "Every 15 seconds"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p50"
+  },
+  {
+    "id": "T4-012",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How many sequential data packets at proper depth are needed to prove 30-second hold?",
+    "choices": [
+      "Seven (7)",
+      "Six (6)",
+      "Ten (10)",
+      "Five (5)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p50"
+  },
+  {
+    "id": "T4-013",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What data must be included in each transmitted data packet?",
+    "choices": [
+      "Company number, time data, and pressure/depth data",
+      "Only depth data",
+      "Only time data",
+      "Company name and location"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "T4-014",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What units must pressure data be displayed in?",
+    "choices": [
+      "Pascals (pa) or kilopascals (kpa)",
+      "PSI or bar",
+      "Atmospheres",
+      "Any unit is acceptable"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "T4-015",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What units must depth data be displayed in?",
+    "choices": [
+      "Meters (m) or centimeters (cm)",
+      "Feet or inches",
+      "Fathoms",
+      "Any unit is acceptable"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "T4-016",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How is the data graphed after recovery?",
+    "choices": [
+      "Depth over time (time on X axis, depth on Y axis)",
+      "Pressure over temperature",
+      "Speed over distance",
+      "Voltage over current"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p53"
+  },
+  {
+    "id": "T4-017",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "Companies may draw the depth vs time graph by hand.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p53"
+  },
+  {
+    "id": "T4-018",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What minimum size feature must floats have for MATE ROV recovery?",
+    "choices": [
+      "At least 5 cm wide and protruding 5 cm from the float",
+      "At least 3 cm wide and protruding 3 cm",
+      "At least 10 cm wide and protruding 10 cm",
+      "At least 2 cm wide and protruding 2 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p54"
+  },
+  {
+    "id": "T4-019",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "Floats may have an airline or rope connected to the surface.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p53"
+  },
+  {
+    "id": "T4-020",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "Floats may include cameras onboard.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-002"
+  },
+  {
+    "id": "T4-021",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "At the World Championship, the MATE ROV will recover the float from under the ice.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p51"
+  },
+  {
+    "id": "T4-022",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "The float may have multiple compartments that separate during operation.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p53"
+  },
+  {
+    "id": "T4-023",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "The float antenna must stay within the 1-meter height limit during operation.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p53"
+  },
+  {
+    "id": "T4-024",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "The ROV can interact with the float during the vertical profiles (not just recovery).",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p54"
+  },
+  {
+    "id": "T4-025",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "Companies may include visual cues like LEDs to signal successful depth holds.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p52"
+  },
+  {
+    "id": "ELEC-001",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What nominal voltage must EXPLORER class ROV systems operate at?",
+    "choices": [
+      "48 VDC",
+      "24 VDC",
+      "12 VDC",
+      "120 VAC"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-002E"
+  },
+  {
+    "id": "ELEC-002",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum current allowed for EXPLORER class ROVs?",
+    "choices": [
+      "30 amps at 48 volts",
+      "20 amps at 48 volts",
+      "40 amps at 48 volts",
+      "15 amps at 48 volts"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-009E"
+  },
+  {
+    "id": "ELEC-003",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What type of Anderson connector must be used for the main power connection?",
+    "choices": [
+      "Anderson SBS50BLU",
+      "Anderson PowerPole 45",
+      "Anderson SB50",
+      "Anderson PP75"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-011E"
+  },
+  {
+    "id": "ELEC-004",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What brand of inline fuse must be used?",
+    "choices": [
+      "Littelfuse",
+      "Bussmann",
+      "Cooper",
+      "Any brand is acceptable"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-001E"
+  },
+  {
+    "id": "ELEC-005",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum distance from the Anderson connector to the Littelfuse?",
+    "choices": [
+      "30 cm",
+      "50 cm",
+      "20 cm",
+      "100 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-010E"
+  },
+  {
+    "id": "ELEC-006",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "Where must voltage conversion from 48V occur?",
+    "choices": [
+      "On board the ROV",
+      "In the surface control box",
+      "At the power supply",
+      "In the tether"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-003E, ELEC-005E"
+  },
+  {
+    "id": "ELEC-007",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "ESCs and H-bridges are allowed on the surface.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-003E"
+  },
+  {
+    "id": "ELEC-008",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "Voltage may be increased above 48 volts nominal anywhere in the ROV system.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-006E"
+  },
+  {
+    "id": "ELEC-009",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What fuse sizes are available for EXPLORER class?",
+    "choices": [
+      "20 amp, 25 amp, and 30 amp",
+      "10 amp, 15 amp, and 20 amp",
+      "25 amp, 30 amp, and 40 amp",
+      "15 amp, 20 amp, and 25 amp"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p77"
+  },
+  {
+    "id": "ELEC-010",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "How is the proper fuse size determined for 2026?",
+    "choices": [
+      "Measure Full Load Amps (FLA) in water and select the next standard size above FLA",
+      "Add up all component current ratings",
+      "Multiply total current by 150%",
+      "Use the maximum allowed fuse size"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p76-77"
+  },
+  {
+    "id": "ELEC-011",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What color is the 20 amp JCASE fuse?",
+    "choices": [
+      "Blue",
+      "White",
+      "Pink",
+      "Yellow"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p77"
+  },
+  {
+    "id": "ELEC-012",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What color is the 25 amp JCASE fuse?",
+    "choices": [
+      "White",
+      "Blue",
+      "Pink",
+      "Green"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p77"
+  },
+  {
+    "id": "ELEC-013",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What color is the 30 amp JCASE fuse?",
+    "choices": [
+      "Pink",
+      "White",
+      "Blue",
+      "Red"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p77"
+  },
+  {
+    "id": "ELEC-014",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "How many replacement fuses are allowed during a product demonstration?",
+    "choices": [
+      "One",
+      "Two",
+      "Three",
+      "Unlimited"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-010E"
+  },
+  {
+    "id": "ELEC-015",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "Taping a connection with electrical tape only constitutes a sealed connection.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-018E"
+  },
+  {
+    "id": "ELEC-016",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "Disposable motors (exposed motors with no waterproofing) are permitted.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-019E"
+  },
+  {
+    "id": "ELEC-017",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "Onboard electrical power (batteries) is allowed on the primary ROV.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-020E"
+  },
+  {
+    "id": "ELEC-018",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "How quickly must an ROV system stop functioning after disconnection from the surface supply?",
+    "choices": [
+      "Less than 5 seconds",
+      "Less than 10 seconds",
+      "Less than 3 seconds",
+      "Less than 1 second"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-021E"
+  },
+  {
+    "id": "ELEC-019",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What standard must surface control box guards/shields meet when ROV is in use?",
+    "choices": [
+      "IP-30 standards (<2.5 mm)",
+      "IP-20 standards (<12.5 mm)",
+      "IP-40 standards (<1 mm)",
+      "IP-10 standards (<25 mm)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-023E"
+  },
+  {
+    "id": "ELEC-020",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "USB cameras plugged directly into laptops are allowed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual CCC-004E"
+  },
+  {
+    "id": "ELEC-021",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "All cameras must be powered by the MATE supply, including USB cameras.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual CCC-004E"
+  },
+  {
+    "id": "ELEC-022",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "Circuit breakers may be used as the primary circuit protection on the ROV system.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-001E note"
+  },
+  {
+    "id": "ELEC-023",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What happens if a company blows their second fuse during demonstration?",
+    "choices": [
+      "The demonstration is over and no additional points will be earned",
+      "They receive a 5-point penalty",
+      "They can request a third fuse",
+      "The clock stops for repairs"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-010E"
+  },
+  {
+    "id": "ELEC-024",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What must be shown on the SID for 2026?",
+    "choices": [
+      "Full load amps (FLA) in water value and fuse size selected",
+      "All component current ratings",
+      "Wire gauge specifications",
+      "Only the fuse symbol"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual DOC-001"
+  },
+  {
+    "id": "ELEC-025",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What is the voltage and amperage limit for independent sensors?",
+    "choices": [
+      "12 volts, 3 amps",
+      "24 volts, 5 amps",
+      "5 volts, 1 amp",
+      "48 volts, 10 amps"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-IS-001"
+  },
+  {
+    "id": "NRD-001",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum voltage for the vertical profiling float?",
+    "choices": [
+      "12 VDC",
+      "24 VDC",
+      "48 VDC",
+      "5 VDC"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-001"
+  },
+  {
+    "id": "NRD-002",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum amperage for the vertical profiling float?",
+    "choices": [
+      "5 amps",
+      "3 amps",
+      "10 amps",
+      "1 amp"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-001"
+  },
+  {
+    "id": "NRD-003",
+    "category": "non_rov_device",
+    "type": "true_false",
+    "prompt": "The float can be powered from the surface.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-001"
+  },
+  {
+    "id": "NRD-004",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What battery types are allowed for non-ROV devices?",
+    "choices": [
+      "NiMH and AGM only",
+      "LiPo and Li-ion only",
+      "Alkaline only",
+      "Any battery type"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-003"
+  },
+  {
+    "id": "NRD-005",
+    "category": "non_rov_device",
+    "type": "true_false",
+    "prompt": "Alkaline batteries are allowed for non-ROV devices.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-003"
+  },
+  {
+    "id": "NRD-006",
+    "category": "non_rov_device",
+    "type": "true_false",
+    "prompt": "High discharge LiPo batteries are allowed for non-ROV devices.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-003"
+  },
+  {
+    "id": "NRD-007",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum fuse size for a NiMH AA battery?",
+    "choices": [
+      "2.0 A",
+      "5.0 A",
+      "1.0 A",
+      "3.0 A"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p74"
+  },
+  {
+    "id": "NRD-008",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum fuse size for NiMH C or D batteries?",
+    "choices": [
+      "5.0 A",
+      "2.0 A",
+      "10.0 A",
+      "3.0 A"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p74"
+  },
+  {
+    "id": "NRD-009",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum distance from battery positive terminal to fuse?",
+    "choices": [
+      "5 cm",
+      "10 cm",
+      "15 cm",
+      "30 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-004"
+  },
+  {
+    "id": "NRD-010",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the minimum diameter of a pressure relief hole on a float enclosure?",
+    "choices": [
+      "2.5 cm",
+      "1.5 cm",
+      "3.0 cm",
+      "1.0 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-006"
+  },
+  {
+    "id": "NRD-011",
+    "category": "non_rov_device",
+    "type": "true_false",
+    "prompt": "Pressure release valves are acceptable for float enclosures.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-006"
+  },
+  {
+    "id": "NRD-012",
+    "category": "non_rov_device",
+    "type": "true_false",
+    "prompt": "Pop-off end caps that utilize a tightening mechanism (hose clamp, Twist-Tite) are allowed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-006"
+  },
+  {
+    "id": "NRD-013",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the minimum sealing diameter for a pop-off end cap?",
+    "choices": [
+      "2.5 cm or greater",
+      "1.5 cm or greater",
+      "3.0 cm or greater",
+      "2.0 cm or greater"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-006"
+  },
+  {
+    "id": "NRD-014",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum current from a battery pack for non-ROV devices?",
+    "choices": [
+      "5 A",
+      "3 A",
+      "10 A",
+      "2 A"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-004"
+  },
+  {
+    "id": "NRD-015",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum fuse size for a NiMH 9-volt battery?",
+    "choices": [
+      "200 mA",
+      "500 mA",
+      "1 A",
+      "100 mA"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p74"
+  },
+  {
+    "id": "MECH-001",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum ROV weight in air?",
+    "choices": [
+      "35 kg",
+      "25 kg",
+      "40 kg",
+      "30 kg"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-002"
+  },
+  {
+    "id": "MECH-002",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "What happens if a vehicle weighs more than 35 kg?",
+    "choices": [
+      "It will not be allowed to compete in the product demonstration",
+      "It receives a 10-point penalty",
+      "It must remove components until under weight",
+      "Nothing, there is no consequence"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p26"
+  },
+  {
+    "id": "MECH-003",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum operating depth ROVs must be capable of at Worlds?",
+    "choices": [
+      "4 meters",
+      "3 meters",
+      "5 meters",
+      "6 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-003E"
+  },
+  {
+    "id": "MECH-004",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "What depth must electronics housings be capable of operating to at Worlds?",
+    "choices": [
+      "5 meters",
+      "4 meters",
+      "3 meters",
+      "10 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-001"
+  },
+  {
+    "id": "MECH-005",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum distance from the side of the pool for product demonstration tasks?",
+    "choices": [
+      "10 meters",
+      "5 meters",
+      "15 meters",
+      "20 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-003E"
+  },
+  {
+    "id": "MECH-006",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "How far must propeller shrouds extend in front of and behind the propeller?",
+    "choices": [
+      "At least 2 mm",
+      "At least 5 mm",
+      "At least 1 mm",
+      "At least 10 mm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-006"
+  },
+  {
+    "id": "MECH-007",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "What IP standard must thruster guards meet?",
+    "choices": [
+      "IP-20 (<12.5 mm mesh)",
+      "IP-30 (<2.5 mm mesh)",
+      "IP-10 (<25 mm mesh)",
+      "IP-40 (<1 mm mesh)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-006"
+  },
+  {
+    "id": "MECH-008",
+    "category": "mechanical",
+    "type": "true_false",
+    "prompt": "Powered winches or cranes may be used for ROV launch and recovery.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual MECH-004"
+  },
+  {
+    "id": "MECH-009",
+    "category": "mechanical",
+    "type": "true_false",
+    "prompt": "Hand-powered lifts and levers may be used to launch and recover the vehicle.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-004"
+  },
+  {
+    "id": "MECH-010",
+    "category": "mechanical",
+    "type": "true_false",
+    "prompt": "Ladders, tripods, or other bracing equipment are permitted as part of a launch and recovery system.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual MECH-005"
+  },
+  {
+    "id": "MECH-011",
+    "category": "mechanical",
+    "type": "true_false",
+    "prompt": "Sharp edges ('sharps') are allowed on the ROV.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual MECH-007"
+  },
+  {
+    "id": "MECH-012",
+    "category": "mechanical",
+    "type": "true_false",
+    "prompt": "Glass is allowed on the pool deck.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual MECH-007"
+  },
+  {
+    "id": "MECH-013",
+    "category": "mechanical",
+    "type": "true_false",
+    "prompt": "Monitors with glass faceplates may be used.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual MECH-007"
+  },
+  {
+    "id": "MECH-014",
+    "category": "mechanical",
+    "type": "true_false",
+    "prompt": "Gear assemblies must be fully shrouded to IP-20 standards.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-008"
+  },
+  {
+    "id": "MECH-015",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "How high might the rail be that companies need to lift their ROV over at Worlds?",
+    "choices": [
+      "Up to 30 cm",
+      "Up to 50 cm",
+      "Up to 20 cm",
+      "Up to 60 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual OPER-006"
+  },
+  {
+    "id": "FLUID-001",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What is the only allowed hydraulic fluid?",
+    "choices": [
+      "Water only",
+      "Hydraulic oil",
+      "Mineral oil",
+      "Vegetable oil"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-001"
+  },
+  {
+    "id": "FLUID-002",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum hydraulic pressure allowed?",
+    "choices": [
+      "10.33 bars (150 psig)",
+      "6.89 bars (100 psig)",
+      "13.79 bars (200 psig)",
+      "2.75 bars (40 psig)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-002"
+  },
+  {
+    "id": "FLUID-003",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What is the allowed pneumatic fluid?",
+    "choices": [
+      "Compressed air or inert gas only",
+      "Oxygen",
+      "CO2 only",
+      "Any gas"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-005"
+  },
+  {
+    "id": "FLUID-004",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum pneumatic pressure allowed?",
+    "choices": [
+      "2.75 bars (40 psig)",
+      "5.5 bars (80 psig)",
+      "10.33 bars (150 psig)",
+      "1.38 bars (20 psig)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-006"
+  },
+  {
+    "id": "FLUID-005",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What pressure rating must hydraulic components be rated for minimum?",
+    "choices": [
+      "Two (2) times the maximum supply pressure",
+      "One and a half (1.5) times the maximum supply pressure",
+      "Three (3) times the maximum supply pressure",
+      "Equal to the maximum supply pressure"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-003"
+  },
+  {
+    "id": "FLUID-006",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What pressure rating must pneumatic components be rated for minimum?",
+    "choices": [
+      "Two and a half (2.5) times the maximum supply pressure",
+      "Two (2) times the maximum supply pressure",
+      "Three (3) times the maximum supply pressure",
+      "One and a half (1.5) times the maximum supply pressure"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-007"
+  },
+  {
+    "id": "FLUID-007",
+    "category": "fluid_power",
+    "type": "true_false",
+    "prompt": "Pressurized cylinders (SCUBA tanks) are allowed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual FLUID-009"
+  },
+  {
+    "id": "FLUID-008",
+    "category": "fluid_power",
+    "type": "true_false",
+    "prompt": "Electronic housings may be pressurized.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual FLUID-010"
+  },
+  {
+    "id": "FLUID-009",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What score must be achieved on the fluid power quiz?",
+    "choices": [
+      "100%",
+      "80%",
+      "90%",
+      "70%"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-013"
+  },
+  {
+    "id": "FLUID-010",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum total storage capacity for pressure accumulators on the ROV?",
+    "choices": [
+      "1.25 L",
+      "2.0 L",
+      "0.5 L",
+      "3.0 L"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-012"
+  },
+  {
+    "id": "FLUID-011",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What size hole is required for unpressurized air containers?",
+    "choices": [
+      "At least 1/4-inch (6.35 mm)",
+      "At least 1/2-inch (12.7 mm)",
+      "At least 1/8-inch (3.2 mm)",
+      "At least 1-inch (25.4 mm)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-011"
+  },
+  {
+    "id": "FLUID-012",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "By what date must the fluid power quiz be completed?",
+    "choices": [
+      "April 30, 2026",
+      "May 15, 2026",
+      "March 31, 2026",
+      "June 1, 2026"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-013"
+  },
+  {
+    "id": "FLUID-013",
+    "category": "fluid_power",
+    "type": "true_false",
+    "prompt": "At the World Championship, MATE will provide compressed air at each station.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p82"
+  },
+  {
+    "id": "FLUID-014",
+    "category": "fluid_power",
+    "type": "true_false",
+    "prompt": "Aquarium tubing is acceptable for pressurized pneumatic systems.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual FLUID-007 note"
+  },
+  {
+    "id": "FLUID-015",
+    "category": "fluid_power",
+    "type": "true_false",
+    "prompt": "Chemical creation of gases is allowed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual section 3.6.7"
+  },
+  {
+    "id": "OPER-001",
+    "category": "operations",
+    "type": "multiple_choice",
+    "prompt": "How many people may operate on the pool deck during product demonstration?",
+    "choices": [
+      "At least 3 but not more than 6",
+      "At least 2 but not more than 4",
+      "At least 4 but not more than 8",
+      "Exactly 5"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual OPER-007"
+  },
+  {
+    "id": "OPER-002",
+    "category": "operations",
+    "type": "multiple_choice",
+    "prompt": "What temperature range must ROV systems function in?",
+    "choices": [
+      "-2C to 30C",
+      "0C to 25C",
+      "5C to 35C",
+      "-5C to 40C"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual OPER-002"
+  },
+  {
+    "id": "OPER-003",
+    "category": "operations",
+    "type": "true_false",
+    "prompt": "Measurement devices may be calibrated by mentors or advisors.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual OPER-008"
+  },
+  {
+    "id": "OPER-004",
+    "category": "operations",
+    "type": "true_false",
+    "prompt": "System maintenance may be conducted by company mentors or advisors.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual OPER-009"
+  },
+  {
+    "id": "OPER-005",
+    "category": "operations",
+    "type": "true_false",
+    "prompt": "EXPLORER class companies are required to design and build only ONE ROV.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual OPER-001"
+  },
+  {
+    "id": "OPER-006",
+    "category": "operations",
+    "type": "true_false",
+    "prompt": "Floating eyeballs or vehicles not hard-connected to the main ROV frame are permitted.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual OPER-001"
+  },
+  {
+    "id": "OPER-007",
+    "category": "operations",
+    "type": "true_false",
+    "prompt": "Surface switch box controllers are permitted for EXPLORER class.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-022E"
+  },
+  {
+    "id": "OPER-008",
+    "category": "operations",
+    "type": "multiple_choice",
+    "prompt": "What is NOT included in the ROV weight measurement?",
+    "choices": [
+      "The tether, topside control system, vertical profiling float, and removable independent sensors",
+      "Only the tether",
+      "Only the tools",
+      "Everything is included"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p25"
+  },
+  {
+    "id": "OPER-009",
+    "category": "operations",
+    "type": "multiple_choice",
+    "prompt": "What is the recommended minimum power cable length from control system to power supply?",
+    "choices": [
+      "At least 2 meters",
+      "At least 1 meter",
+      "At least 3 meters",
+      "At least 50 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p78"
+  },
+  {
+    "id": "OPER-010",
+    "category": "operations",
+    "type": "true_false",
+    "prompt": "Carts will be able to reach all mission station areas at Worlds.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual MECH-002 note"
+  },
+  {
+    "id": "SAFE-001",
+    "category": "safety",
+    "type": "multiple_choice",
+    "prompt": "How many times can a company fail safety inspection before disqualification?",
+    "choices": [
+      "Three times (three strikes)",
+      "Two times",
+      "One time",
+      "Four times"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p67"
+  },
+  {
+    "id": "SAFE-002",
+    "category": "safety",
+    "type": "multiple_choice",
+    "prompt": "What card do companies receive after passing safety inspection?",
+    "choices": [
+      "Blue PASSED Card",
+      "Green PASSED Card",
+      "Yellow APPROVED Card",
+      "Red CLEARED Card"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p67"
+  },
+  {
+    "id": "SAFE-003",
+    "category": "safety",
+    "type": "true_false",
+    "prompt": "Companies may use equipment that did not participate in safety inspection.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p66"
+  },
+  {
+    "id": "SAFE-004",
+    "category": "safety",
+    "type": "multiple_choice",
+    "prompt": "By when must companies at Worlds pass their safety inspection?",
+    "choices": [
+      "By the end of the first day of competition",
+      "Before their first product demonstration",
+      "Within 24 hours of arrival",
+      "Before the opening ceremony"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p67"
+  },
+  {
+    "id": "SAFE-005",
+    "category": "safety",
+    "type": "true_false",
+    "prompt": "MATE highly recommends using transparent, see-through electronic enclosures.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p68"
+  },
+  {
+    "id": "SAFE-006",
+    "category": "safety",
+    "type": "true_false",
+    "prompt": "Companies with non-transparent enclosures must open them for safety inspectors.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p68"
+  },
+  {
+    "id": "SAFE-007",
+    "category": "safety",
+    "type": "true_false",
+    "prompt": "Close-toed shoes are required on the pool deck.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p95"
+  },
+  {
+    "id": "SAFE-008",
+    "category": "safety",
+    "type": "true_false",
+    "prompt": "Safety glasses are required when working on the vehicle.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p95"
+  },
+  {
+    "id": "SAFE-009",
+    "category": "safety",
+    "type": "true_false",
+    "prompt": "Personal flotation devices (PFDs) will be required at each venue at Worlds.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p95"
+  },
+  {
+    "id": "SAFE-010",
+    "category": "safety",
+    "type": "multiple_choice",
+    "prompt": "What document must companies bring to the mission station before each product demonstration?",
+    "choices": [
+      "JSEA (Jobsite Safety and Environment Analysis)",
+      "Technical Documentation",
+      "Company Spec Sheet",
+      "SID"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p59"
+  },
+  {
+    "id": "SAFE-011",
+    "category": "safety",
+    "type": "multiple_choice",
+    "prompt": "What happens if a company doesn't have a JSEA at the product demonstration?",
+    "choices": [
+      "They will not be allowed to compete in the product demonstration run",
+      "They receive a 5-point penalty",
+      "They must write one on the spot",
+      "Nothing happens"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p59"
+  },
+  {
+    "id": "SAFE-012",
+    "category": "safety",
+    "type": "multiple_choice",
+    "prompt": "What should the JSEA focus on?",
+    "choices": [
+      "Deck/dive operations (pool side operations) only",
+      "Shop safety and tool safety",
+      "ROV building process",
+      "All aspects of the project"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p61"
+  },
+  {
+    "id": "SAFE-013",
+    "category": "safety",
+    "type": "true_false",
+    "prompt": "Tape, glue, and zip ties are acceptable methods of strain relief.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-025E"
+  },
+  {
+    "id": "SAFE-014",
+    "category": "safety",
+    "type": "true_false",
+    "prompt": "The ROV should be capable of being lifted by the tether without damaging the connection.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-025E"
+  },
+  {
+    "id": "SAFE-015",
+    "category": "safety",
+    "type": "true_false",
+    "prompt": "120VAC wiring must be physically separated from DC wiring in the control station.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-024E"
+  },
+  {
+    "id": "DOC-001",
+    "category": "documentation",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum size of the SID?",
+    "choices": [
+      "One 8.5\" x 11\" page",
+      "Two 8.5\" x 11\" pages",
+      "One 11\" x 17\" page",
+      "No limit"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual DOC-001"
+  },
+  {
+    "id": "DOC-002",
+    "category": "documentation",
+    "type": "true_false",
+    "prompt": "Hand-drawn SIDs are permitted.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual DOC-001"
+  },
+  {
+    "id": "DOC-003",
+    "category": "documentation",
+    "type": "multiple_choice",
+    "prompt": "What symbols must be used on the SID?",
+    "choices": [
+      "ANSI, NEMA, or IEC standard symbols",
+      "Any symbols the team prefers",
+      "Only ANSI symbols",
+      "Custom symbols with a legend"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual DOC-001"
+  },
+  {
+    "id": "DOC-004",
+    "category": "documentation",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum file size for technical documentation?",
+    "choices": [
+      "8 MB",
+      "2 MB",
+      "5 MB",
+      "10 MB"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual DOC-007"
+  },
+  {
+    "id": "DOC-005",
+    "category": "documentation",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum file size for other documents (not tech doc)?",
+    "choices": [
+      "2 MB",
+      "5 MB",
+      "8 MB",
+      "1 MB"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual DOC-007"
+  },
+  {
+    "id": "DOC-006",
+    "category": "documentation",
+    "type": "multiple_choice",
+    "prompt": "What format must all documentation be submitted in?",
+    "choices": [
+      "Searchable PDF",
+      "Microsoft Word",
+      "Plain text",
+      "Any format"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual DOC-006"
+  },
+  {
+    "id": "DOC-007",
+    "category": "documentation",
+    "type": "multiple_choice",
+    "prompt": "How many pages is the non-ROV device design document limited to?",
+    "choices": [
+      "2 pages (plus 1 page SID)",
+      "3 pages total",
+      "1 page only",
+      "5 pages"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual DOC-004"
+  },
+  {
+    "id": "DOC-008",
+    "category": "documentation",
+    "type": "multiple_choice",
+    "prompt": "What is the documentation submission deadline for World Championship?",
+    "choices": [
+      "May 21, 2026, 11:59 PM Hawaii Time",
+      "May 15, 2026, 11:59 PM Hawaii Time",
+      "June 1, 2026, 11:59 PM Hawaii Time",
+      "April 30, 2026, 11:59 PM Hawaii Time"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual DOC-011"
+  },
+  {
+    "id": "DOC-009",
+    "category": "documentation",
+    "type": "multiple_choice",
+    "prompt": "What is the video demonstration submission deadline for World Championship?",
+    "choices": [
+      "May 15, 2026, 11:59 PM Hawaii Time",
+      "May 21, 2026, 11:59 PM Hawaii Time",
+      "May 1, 2026, 11:59 PM Hawaii Time",
+      "June 1, 2026, 11:59 PM Hawaii Time"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual DOC-014"
+  },
+  {
+    "id": "DOC-010",
+    "category": "documentation",
+    "type": "multiple_choice",
+    "prompt": "What is the marketing display size limit?",
+    "choices": [
+      "36\" tall by 48\" wide",
+      "24\" tall by 36\" wide",
+      "48\" tall by 72\" wide",
+      "30\" tall by 40\" wide"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p101"
+  },
+  {
+    "id": "DOC-011",
+    "category": "documentation",
+    "type": "multiple_choice",
+    "prompt": "What resolution and size must the digital marketing display be?",
+    "choices": [
+      "300 dpi minimum, 24 in x 36 in or A1",
+      "150 dpi minimum, 24 in x 36 in",
+      "72 dpi minimum, any size",
+      "600 dpi minimum, 11 in x 17 in"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual DOC-008"
+  },
+  {
+    "id": "DOC-012",
+    "category": "documentation",
+    "type": "true_false",
+    "prompt": "Companies may use AI to write or prepare their technical documentation.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p96"
+  },
+  {
+    "id": "DOC-013",
+    "category": "documentation",
+    "type": "true_false",
+    "prompt": "Companies should describe how they used AI as a tool in their technical documentation.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p96"
+  },
+  {
+    "id": "DOC-014",
+    "category": "documentation",
+    "type": "true_false",
+    "prompt": "MATE will provide display boards for marketing displays at Worlds.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p101"
+  },
+  {
+    "id": "DOC-015",
+    "category": "documentation",
+    "type": "multiple_choice",
+    "prompt": "How many companies share a six-foot table for marketing displays?",
+    "choices": [
+      "Two companies",
+      "One company",
+      "Three companies",
+      "Four companies"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p101"
+  },
+  {
+    "id": "RULE-001",
+    "category": "rules",
+    "type": "true_false",
+    "prompt": "Companies may switch time slots with another company.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p91"
+  },
+  {
+    "id": "RULE-002",
+    "category": "rules",
+    "type": "true_false",
+    "prompt": "Instructors or mentors may be part of the product demonstration team.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p91"
+  },
+  {
+    "id": "RULE-003",
+    "category": "rules",
+    "type": "true_false",
+    "prompt": "Companies may alternate students on the demo team for different product demonstration attempts.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p91"
+  },
+  {
+    "id": "RULE-004",
+    "category": "rules",
+    "type": "multiple_choice",
+    "prompt": "What is the penalty for pulling on the tether to speed up recovery?",
+    "choices": [
+      "One warning, then 5 points deducted for each future infraction",
+      "Immediate disqualification",
+      "10 points deducted per occurrence",
+      "No penalty"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p92"
+  },
+  {
+    "id": "RULE-005",
+    "category": "rules",
+    "type": "multiple_choice",
+    "prompt": "What is the penalty for each diver assist at Worlds?",
+    "choices": [
+      "5-point penalty",
+      "10-point penalty",
+      "3-point penalty",
+      "No penalty"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p92"
+  },
+  {
+    "id": "RULE-006",
+    "category": "rules",
+    "type": "multiple_choice",
+    "prompt": "At which venue(s) is diver assistance available at Worlds?",
+    "choices": [
+      "Only the Offshore Engineering Basin",
+      "All three venues",
+      "Flume Tank and Ice Tank only",
+      "None of the venues"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p92"
+  },
+  {
+    "id": "RULE-007",
+    "category": "rules",
+    "type": "true_false",
+    "prompt": "Pilots may look into the pool when piloting their ROV.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual CCC-004E"
+  },
+  {
+    "id": "RULE-008",
+    "category": "rules",
+    "type": "multiple_choice",
+    "prompt": "What communication is allowed between pool edge and pilot team members?",
+    "choices": [
+      "Only tether management issues (how much tether is out/remaining)",
+      "All communication is allowed",
+      "No communication is allowed",
+      "Only task-related information"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p93"
+  },
+  {
+    "id": "RULE-009",
+    "category": "rules",
+    "type": "true_false",
+    "prompt": "Cell phones are permitted during product demonstration.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p93"
+  },
+  {
+    "id": "RULE-010",
+    "category": "rules",
+    "type": "true_false",
+    "prompt": "Demo team members may enter the water to complete object recovery.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p93"
+  },
+  {
+    "id": "RULE-011",
+    "category": "rules",
+    "type": "true_false",
+    "prompt": "Once a chief judge rules on a challenge, appeals to other competition officials are allowed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p94"
+  },
+  {
+    "id": "RULE-012",
+    "category": "rules",
+    "type": "true_false",
+    "prompt": "Complete, assembled, commercial ROVs may be used in the competition.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p91"
+  },
+  {
+    "id": "RULE-013",
+    "category": "rules",
+    "type": "true_false",
+    "prompt": "Adults may write or edit software code for the ROV.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p90"
+  },
+  {
+    "id": "RULE-014",
+    "category": "rules",
+    "type": "true_false",
+    "prompt": "Radio transmitters operating on separate batteries are permitted.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p94"
+  },
+  {
+    "id": "RULE-015",
+    "category": "rules",
+    "type": "true_false",
+    "prompt": "MATE will stop the clock to resolve wireless control issues.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p94"
+  },
+  {
+    "id": "LASR-001",
+    "category": "laser",
+    "type": "multiple_choice",
+    "prompt": "By what date must laser specifications be submitted?",
+    "choices": [
+      "May 15, 2026",
+      "April 30, 2026",
+      "May 21, 2026",
+      "June 1, 2026"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual LASR-001"
+  },
+  {
+    "id": "LASR-002",
+    "category": "laser",
+    "type": "multiple_choice",
+    "prompt": "What wavelength ranges are allowed for lasers?",
+    "choices": [
+      "630-680 nm (red) or near 532 nm (green)",
+      "400-500 nm (blue) or 700-800 nm (infrared)",
+      "Any visible wavelength",
+      "Only 650 nm (red)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual LASR-002"
+  },
+  {
+    "id": "LASR-003",
+    "category": "laser",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum power for red lasers?",
+    "choices": [
+      "5 mW",
+      "1 mW",
+      "10 mW",
+      "3 mW"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual LASR-002"
+  },
+  {
+    "id": "LASR-004",
+    "category": "laser",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum power for green lasers?",
+    "choices": [
+      "1 mW",
+      "5 mW",
+      "3 mW",
+      "10 mW"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual LASR-002"
+  },
+  {
+    "id": "LASR-005",
+    "category": "laser",
+    "type": "multiple_choice",
+    "prompt": "What laser classes are allowed?",
+    "choices": [
+      "Class I, Class II, or Class IIIa",
+      "Class I only",
+      "Class I and Class II only",
+      "Any class up to Class IV"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual LASR-002"
+  },
+  {
+    "id": "LASR-006",
+    "category": "laser",
+    "type": "multiple_choice",
+    "prompt": "How far from the laser must the beam stop be when out of water?",
+    "choices": [
+      "Within 30 cm",
+      "Within 50 cm",
+      "Within 10 cm",
+      "Within 1 meter"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual LASR-007"
+  },
+  {
+    "id": "LASR-007",
+    "category": "laser",
+    "type": "multiple_choice",
+    "prompt": "What color must the beam stop be painted?",
+    "choices": [
+      "Flat black",
+      "White",
+      "Red",
+      "Any bright color"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual LASR-007"
+  },
+  {
+    "id": "LASR-008",
+    "category": "laser",
+    "type": "true_false",
+    "prompt": "The beam stop may be removed by hand when the ROV enters the pool.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual LASR-007"
+  },
+  {
+    "id": "LASR-009",
+    "category": "laser",
+    "type": "true_false",
+    "prompt": "Lasers may be powered by batteries on the vehicle.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual LASR-005"
+  },
+  {
+    "id": "LASR-010",
+    "category": "laser",
+    "type": "true_false",
+    "prompt": "Laser safety glasses are required when working with the laser while ROV is out of water.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual LASR-010"
+  },
+  {
+    "id": "ENGPR-001",
+    "category": "engineering_presentation",
+    "type": "multiple_choice",
+    "prompt": "How long is the engineering presentation?",
+    "choices": [
+      "15 minutes",
+      "20 minutes",
+      "10 minutes",
+      "30 minutes"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p98"
+  },
+  {
+    "id": "ENGPR-002",
+    "category": "engineering_presentation",
+    "type": "multiple_choice",
+    "prompt": "How long is the Q&A period after the engineering presentation?",
+    "choices": [
+      "Up to 15 minutes",
+      "Up to 10 minutes",
+      "Up to 20 minutes",
+      "Up to 5 minutes"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p98"
+  },
+  {
+    "id": "ENGPR-003",
+    "category": "engineering_presentation",
+    "type": "true_false",
+    "prompt": "Electronic forms of presentation (PowerPoint, Keynote slides) are permitted.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p99"
+  },
+  {
+    "id": "ENGPR-004",
+    "category": "engineering_presentation",
+    "type": "true_false",
+    "prompt": "Companies are required to have their ROV with them during the engineering presentation.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p99"
+  },
+  {
+    "id": "ENGPR-005",
+    "category": "engineering_presentation",
+    "type": "true_false",
+    "prompt": "Companies may power up their vehicle during the engineering presentation.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p99"
+  },
+  {
+    "id": "ENGPR-006",
+    "category": "engineering_presentation",
+    "type": "multiple_choice",
+    "prompt": "How many videos may companies bring to demonstrate designs that can't be shown without power?",
+    "choices": [
+      "Maximum of two videos, each no more than 30 seconds",
+      "Maximum of one video, no more than 60 seconds",
+      "Maximum of three videos, each no more than 20 seconds",
+      "No videos are permitted"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p99"
+  },
+  {
+    "id": "ENGPR-007",
+    "category": "engineering_presentation",
+    "type": "true_false",
+    "prompt": "All student members of the company must be prepared to participate in the presentation and Q&A.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p99"
+  },
+  {
+    "id": "ENGPR-008",
+    "category": "engineering_presentation",
+    "type": "true_false",
+    "prompt": "MATE will provide audio visual aids like projectors and whiteboards for presentations.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p99"
+  },
+  {
+    "id": "ENGPR-009",
+    "category": "engineering_presentation",
+    "type": "true_false",
+    "prompt": "Companies may bring printed posters or flip charts for their presentation.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p99"
+  },
+  {
+    "id": "ENGPR-010",
+    "category": "engineering_presentation",
+    "type": "true_false",
+    "prompt": "Companies must show the SID to judges before the presentation begins.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p98"
+  },
+  {
+    "id": "SONAR-001",
+    "category": "sonar_bonus",
+    "type": "multiple_choice",
+    "prompt": "What sonar will be provided for the collaborative bonus mission?",
+    "choices": [
+      "Cerulean Omniscan 450 FS Imaging Sonar",
+      "BlueRobotics Ping360",
+      "Tritech Gemini",
+      "Imagenex 852"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p54"
+  },
+  {
+    "id": "SONAR-002",
+    "category": "sonar_bonus",
+    "type": "true_false",
+    "prompt": "Companies must purchase the Cerulean sonar for the bonus mission.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p55"
+  },
+  {
+    "id": "SONAR-003",
+    "category": "sonar_bonus",
+    "type": "multiple_choice",
+    "prompt": "How will the sonar be powered?",
+    "choices": [
+      "Independently powered from the surface (companies don't need to provide power)",
+      "By the ROV's 48V supply",
+      "By batteries on the sonar",
+      "By USB from a laptop"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p55"
+  },
+  {
+    "id": "SONAR-004",
+    "category": "sonar_bonus",
+    "type": "multiple_choice",
+    "prompt": "How does the sonar connect to surface equipment?",
+    "choices": [
+      "Via Ethernet port to a laptop or device",
+      "Via USB",
+      "Via HDMI",
+      "Via wireless connection"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p56"
+  },
+  {
+    "id": "SONAR-005",
+    "category": "sonar_bonus",
+    "type": "multiple_choice",
+    "prompt": "What software must companies have installed before Worlds for the sonar?",
+    "choices": [
+      "SonarView",
+      "Cerulean Commander",
+      "Ping Viewer",
+      "Omniscan Pro"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p56"
+  },
+  {
+    "id": "SONAR-006",
+    "category": "sonar_bonus",
+    "type": "multiple_choice",
+    "prompt": "How long will companies have to integrate the sonar before the bonus mission?",
+    "choices": [
+      "Approximately 20 minutes",
+      "Approximately 10 minutes",
+      "Approximately 30 minutes",
+      "Approximately 5 minutes"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p55"
+  },
+  {
+    "id": "SONAR-007",
+    "category": "sonar_bonus",
+    "type": "multiple_choice",
+    "prompt": "How long will companies have to remove the sonar after the bonus mission?",
+    "choices": [
+      "Approximately 10 minutes",
+      "Approximately 5 minutes",
+      "Approximately 20 minutes",
+      "Approximately 15 minutes"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p55"
+  },
+  {
+    "id": "SONAR-008",
+    "category": "sonar_bonus",
+    "type": "multiple_choice",
+    "prompt": "What type of water will the collaborative bonus mission be conducted in?",
+    "choices": [
+      "Saltwater",
+      "Freshwater",
+      "Chlorinated pool water",
+      "EGADS solution"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p54"
+  },
+  {
+    "id": "SONAR-009",
+    "category": "sonar_bonus",
+    "type": "multiple_choice",
+    "prompt": "What attachment system does the sonar use?",
+    "choices": [
+      "Quick release mount and plate",
+      "Permanent bolts",
+      "Magnetic attachment",
+      "Velcro straps"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p55"
+  },
+  {
+    "id": "SONAR-010",
+    "category": "sonar_bonus",
+    "type": "true_false",
+    "prompt": "Companies must include a photo of their sonar attachment device with the Company Safety Review.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p106-107"
+  },
+  {
+    "id": "VIDEO-001",
+    "category": "video_demo",
+    "type": "multiple_choice",
+    "prompt": "How long must the 48-volt power supply be shown in the demonstration video?",
+    "choices": [
+      "15 seconds or more",
+      "10 seconds or more",
+      "30 seconds or more",
+      "5 seconds or more"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p5"
+  },
+  {
+    "id": "VIDEO-002",
+    "category": "video_demo",
+    "type": "multiple_choice",
+    "prompt": "How long must the inside of the control box be shown in the demonstration video?",
+    "choices": [
+      "30 seconds or more",
+      "15 seconds or more",
+      "60 seconds or more",
+      "10 seconds or more"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p5"
+  },
+  {
+    "id": "VIDEO-003",
+    "category": "video_demo",
+    "type": "multiple_choice",
+    "prompt": "How long must each side of the ROV be shown (6 sides total)?",
+    "choices": [
+      "10 seconds or more per side (60 seconds total)",
+      "5 seconds or more per side (30 seconds total)",
+      "15 seconds or more per side (90 seconds total)",
+      "20 seconds or more per side (120 seconds total)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p5"
+  },
+  {
+    "id": "VIDEO-004",
+    "category": "video_demo",
+    "type": "multiple_choice",
+    "prompt": "How long must the product demonstration video task portion be completed in?",
+    "choices": [
+      "15 minutes",
+      "20 minutes",
+      "10 minutes",
+      "30 minutes"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p5"
+  },
+  {
+    "id": "VIDEO-005",
+    "category": "video_demo",
+    "type": "true_false",
+    "prompt": "The product demonstration video may cut between camera angles.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p6"
+  },
+  {
+    "id": "VIDEO-006",
+    "category": "video_demo",
+    "type": "true_false",
+    "prompt": "The video may show a split screen or separate window with ROV camera footage.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p6"
+  },
+  {
+    "id": "VIDEO-007",
+    "category": "video_demo",
+    "type": "true_false",
+    "prompt": "Companies that advance from an EXPLORER class regional must submit a task demonstration video.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p6"
+  },
+  {
+    "id": "VIDEO-008",
+    "category": "video_demo",
+    "type": "true_false",
+    "prompt": "Companies that advance from regionals must still submit the design and safety specifications video.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p6"
+  },
+  {
+    "id": "VIDEO-009",
+    "category": "video_demo",
+    "type": "true_false",
+    "prompt": "Minor changes to the ROV after video demonstration are allowed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p6"
+  },
+  {
+    "id": "VIDEO-010",
+    "category": "video_demo",
+    "type": "multiple_choice",
+    "prompt": "What cannot be changed after the video demonstration?",
+    "choices": [
+      "Frame, motor configuration, and control system",
+      "Buoyancy",
+      "Tools and sensors",
+      "Paint color"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p6"
+  },
+  {
+    "id": "C3-001",
+    "category": "command_control",
+    "type": "multiple_choice",
+    "prompt": "What is the voltage and amperage of the AC outlet provided by MATE?",
+    "choices": [
+      "115 VAC, 60 Hz, 15 amps max",
+      "120 VAC, 60 Hz, 20 amps max",
+      "110 VAC, 50 Hz, 10 amps max",
+      "220 VAC, 60 Hz, 30 amps max"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual CCC-001"
+  },
+  {
+    "id": "C3-002",
+    "category": "command_control",
+    "type": "true_false",
+    "prompt": "The AC power source may be used to directly or indirectly power the vehicle.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual CCC-001"
+  },
+  {
+    "id": "C3-003",
+    "category": "command_control",
+    "type": "true_false",
+    "prompt": "Companies are limited in the number of display screens they can use.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual CCC-005E"
+  },
+  {
+    "id": "C3-004",
+    "category": "command_control",
+    "type": "true_false",
+    "prompt": "Large monitors not secured to and stable in the product demonstration station are permitted.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual CCC-008E"
+  },
+  {
+    "id": "C3-005",
+    "category": "command_control",
+    "type": "true_false",
+    "prompt": "Companies should include a video splitter for the livestream at Worlds.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-017E note"
+  },
+  {
+    "id": "C3-006",
+    "category": "command_control",
+    "type": "true_false",
+    "prompt": "Hand crimp tools provide sufficient force for proper Anderson connector connections.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-011E"
+  },
+  {
+    "id": "C3-007",
+    "category": "command_control",
+    "type": "true_false",
+    "prompt": "AC rated connectors may be used for DC applications.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-026E"
+  },
+  {
+    "id": "C3-008",
+    "category": "command_control",
+    "type": "true_false",
+    "prompt": "Connectors must be rated at or above the voltage and current used in their application.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-026E"
+  },
+  {
+    "id": "C3-009",
+    "category": "command_control",
+    "type": "true_false",
+    "prompt": "Wiring 'rat's nests' or 'spaghetti wiring' will pass safety inspection.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-024E"
+  },
+  {
+    "id": "C3-010",
+    "category": "command_control",
+    "type": "true_false",
+    "prompt": "There must be a sign inside the control station indicating which wiring standard is used.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-024E"
+  },
+  {
+    "id": "DATE-001",
+    "category": "deadlines",
+    "type": "multiple_choice",
+    "prompt": "When does registration open for the 2026 season?",
+    "choices": [
+      "December 1, 2025",
+      "January 1, 2026",
+      "November 1, 2025",
+      "October 1, 2025"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p109"
+  },
+  {
+    "id": "DATE-002",
+    "category": "deadlines",
+    "type": "multiple_choice",
+    "prompt": "What is the last day to register for the World Championship?",
+    "choices": [
+      "May 12, 2026",
+      "May 15, 2026",
+      "May 1, 2026",
+      "April 30, 2026"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p109"
+  },
+  {
+    "id": "DATE-003",
+    "category": "deadlines",
+    "type": "multiple_choice",
+    "prompt": "What is the final check-in day at the World Championship?",
+    "choices": [
+      "June 24, 2026",
+      "June 25, 2026",
+      "June 23, 2026",
+      "June 22, 2026"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p24"
+  },
+  {
+    "id": "DATE-004",
+    "category": "deadlines",
+    "type": "multiple_choice",
+    "prompt": "When is the collaborative bonus mission at Worlds?",
+    "choices": [
+      "Saturday, June 27",
+      "Friday, June 26",
+      "Thursday, June 25",
+      "Sunday, June 28"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p54"
+  },
+  {
+    "id": "MISC-001",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "What equipment may companies share during the competition?",
+    "choices": [
+      "Monitors and joysticks/controllers",
+      "Control systems",
+      "Payload tools",
+      "All equipment"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p87"
+  },
+  {
+    "id": "MISC-002",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "What equipment may NOT be shared during the competition?",
+    "choices": [
+      "Control systems and payload tools (grippers, manipulators)",
+      "Monitors",
+      "Joysticks",
+      "Power cables"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p87"
+  },
+  {
+    "id": "MISC-003",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "What does 1 minute of latitude equal?",
+    "choices": [
+      "1 nautical mile",
+      "1 kilometer",
+      "1 mile",
+      "1.5 nautical miles"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p38"
+  },
+  {
+    "id": "MISC-004",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "What NPT fitting connects to MATE-provided compressed air at the station?",
+    "choices": [
+      "1/4-inch NPT male fitting",
+      "1/2-inch NPT male fitting",
+      "3/8-inch NPT male fitting",
+      "1-inch NPT male fitting"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p87"
+  },
+  {
+    "id": "MISC-005",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "How many chairs will be at each product demonstration station?",
+    "choices": [
+      "2-3 chairs",
+      "4-6 chairs",
+      "1 chair",
+      "No chairs"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p92"
+  },
+  {
+    "id": "MISC-006",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "What table size will be provided at product demonstration stations?",
+    "choices": [
+      "One 6-foot table",
+      "One 4-foot table",
+      "Two 6-foot tables",
+      "One 8-foot table"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p92"
+  },
+  {
+    "id": "MISC-007",
+    "category": "miscellaneous",
+    "type": "true_false",
+    "prompt": "MATE will provide video monitors at the product demonstration stations.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p87"
+  },
+  {
+    "id": "MISC-008",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "When must companies notify the Competition Technical Manager about sharing equipment?",
+    "choices": [
+      "At least 4 weeks prior to the event",
+      "At least 2 weeks prior to the event",
+      "At check-in",
+      "During safety inspection"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p87"
+  },
+  {
+    "id": "CORP-001",
+    "category": "corporate_responsibility",
+    "type": "multiple_choice",
+    "prompt": "What are the four categories of corporate responsibility?",
+    "choices": [
+      "Education-focused initiatives, engaging the community, environmental impact, knowledge sharing",
+      "Fundraising, marketing, outreach, volunteering",
+      "Research, development, testing, deployment",
+      "Design, build, test, compete"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p102-104"
+  },
+  {
+    "id": "CORP-002",
+    "category": "corporate_responsibility",
+    "type": "multiple_choice",
+    "prompt": "How many corporate responsibility categories should companies focus on for 2026?",
+    "choices": [
+      "Two or three categories (deeper dive)",
+      "All four categories",
+      "One category only",
+      "As many as possible"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p104"
+  },
+  {
+    "id": "MISC-009",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "What is the water capacity of the Marine Institute's Flume Tank?",
+    "choices": [
+      "1.7 million liters",
+      "1.2 million liters",
+      "2.5 million liters",
+      "500,000 liters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p11"
+  },
+  {
+    "id": "MISC-010",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "What temperature range can the NRC ice tank air temperature be maintained at?",
+    "choices": [
+      "-30C to 15C",
+      "-10C to 20C",
+      "-25C to 10C",
+      "-15C to 25C"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p11"
+  },
+  {
+    "id": "MISC-011",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "How far apart are the ice/wave tanks from the flume tank?",
+    "choices": [
+      "3 km (1.9 miles)",
+      "1 km (0.6 miles)",
+      "5 km (3.1 miles)",
+      "10 km (6.2 miles)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p8"
+  },
+  {
+    "id": "MISC-012",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "What is the distance from the red pipe boundaries to the blue transect area at regionals?",
+    "choices": [
+      "40 cm",
+      "20 cm",
+      "60 cm",
+      "100 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p32"
+  },
+  {
+    "id": "MISC-013",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "How long is the cable connecting the eDNA sensor to its connector?",
+    "choices": [
+      "2 meters",
+      "1 meter",
+      "3 meters",
+      "4 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p41"
+  },
+  {
+    "id": "MISC-014",
+    "category": "miscellaneous",
+    "type": "multiple_choice",
+    "prompt": "What calculation must be performed on the eDNA frequency data?",
+    "choices": [
+      "Determine percent frequency seen (occurrences of each species divided by total count)",
+      "Count total species",
+      "Calculate average depth",
+      "Measure water temperature"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p40"
   }
 ]
