@@ -1,0 +1,2527 @@
+{
+    "id": "GEN-001",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "What is the theme of the 2026 MATE ROV Competition?",
+    "choices": [
+      "Pushing Performance: Science, Technology, & Discovery in Harsh Environments",
+      "Deep Sea Exploration and Discovery",
+      "Coastal Monitoring and Conservation",
+      "Arctic Research and Development"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p2 - Competition theme"
+  },
+  {
+    "id": "GEN-002",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "Where is the 2026 MATE World Championship being held?",
+    "choices": [
+      "St. John's, Newfoundland and Labrador, Canada",
+      "Long Beach, California, USA",
+      "Seattle, Washington, USA",
+      "Halifax, Nova Scotia, Canada"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p11"
+  },
+  {
+    "id": "GEN-003",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "What institution houses the world's largest flume tank?",
+    "choices": [
+      "Marine Institute of Memorial University",
+      "National Research Council Canada",
+      "Woods Hole Oceanographic Institution",
+      "Scripps Institution of Oceanography"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p11"
+  },
+  {
+    "id": "GEN-004",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "What is the water capacity of the Marine Institute's Flume Tank?",
+    "choices": [
+      "1.7 million liters",
+      "1.2 million liters",
+      "2.5 million liters",
+      "500,000 liters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p11"
+  },
+  {
+    "id": "GEN-005",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "What are the two UN-endorsed decades highlighted in the 2026 competition?",
+    "choices": [
+      "Decade of Ocean Science for Sustainable Development and Decade of Action for Cryospheric Sciences",
+      "Decade of Ocean Exploration and Decade of Climate Action",
+      "Decade of Marine Conservation and Decade of Renewable Energy",
+      "Decade of Scientific Discovery and Decade of Environmental Protection"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p10"
+  },
+  {
+    "id": "GEN-006",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "What percentage of the world's freshwater is locked up in the cryosphere?",
+    "choices": [
+      "About 70%",
+      "About 50%",
+      "About 30%",
+      "About 90%"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p10"
+  },
+  {
+    "id": "GEN-007",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "What is the total maximum points available in the 2026 EXPLORER competition?",
+    "choices": [
+      "745 points",
+      "500 points",
+      "1000 points",
+      "600 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p9"
+  },
+  {
+    "id": "GEN-008",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "How many points maximum are available for product demonstrations?",
+    "choices": [
+      "350 points plus time bonus",
+      "500 points",
+      "250 points",
+      "400 points plus time bonus"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p8"
+  },
+  {
+    "id": "GEN-009",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "How many points maximum are available for Technical Documentation?",
+    "choices": [
+      "100 points",
+      "50 points",
+      "150 points",
+      "75 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p9"
+  },
+  {
+    "id": "GEN-010",
+    "category": "general",
+    "type": "multiple_choice",
+    "prompt": "How many points maximum are available for Marketing Display?",
+    "choices": [
+      "50 points",
+      "100 points",
+      "75 points",
+      "25 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p9"
+  },
+  {
+    "id": "VEN-001",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What three unique venues will be used at the 2026 World Championship?",
+    "choices": [
+      "Ice tank, wave tank, and flume tank",
+      "Swimming pool, ice tank, and wave pool",
+      "Flume tank, diving pool, and wave pool",
+      "Ice tank, diving pool, and test tank"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p8"
+  },
+  {
+    "id": "VEN-002",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What are the dimensions of the NRC's ice tank?",
+    "choices": [
+      "90 meters long, 12 meters wide, 3 meters deep",
+      "60 meters long, 10 meters wide, 4 meters deep",
+      "100 meters long, 15 meters wide, 5 meters deep",
+      "50 meters long, 8 meters wide, 2 meters deep"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p21"
+  },
+  {
+    "id": "VEN-003",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What temperature range can the NRC ice tank maintain?",
+    "choices": [
+      "-25°C to 15°C",
+      "-10°C to 20°C",
+      "-30°C to 10°C",
+      "-15°C to 25°C"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p11"
+  },
+  {
+    "id": "VEN-004",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "At what rate can the ice tank grow ice?",
+    "choices": [
+      "2.5 millimeters per hour",
+      "5 millimeters per hour",
+      "1 millimeter per hour",
+      "10 millimeters per hour"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p21"
+  },
+  {
+    "id": "VEN-005",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What is the water velocity range in the Flume Tank?",
+    "choices": [
+      "0–1 meters per second",
+      "0–2 meters per second",
+      "0.5–1.5 meters per second",
+      "0–0.5 meters per second"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p11"
+  },
+  {
+    "id": "VEN-006",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "How thick will the ice sheet be for the float task at the World Championship?",
+    "choices": [
+      "Between 1 cm and 5 cm",
+      "Between 5 cm and 10 cm",
+      "Between 10 cm and 15 cm",
+      "Less than 1 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "VEN-007",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What is the approximate specific gravity of the EGADS solution in the ice tank?",
+    "choices": [
+      "1.025",
+      "1.000",
+      "1.050",
+      "0.998"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "VEN-008",
+    "category": "venues",
+    "type": "multiple_choice",
+    "prompt": "What size is the hole cut into the ice sheet for float deployment?",
+    "choices": [
+      "1 meter x 1 meter",
+      "2 meters x 2 meters",
+      "0.5 meter x 0.5 meter",
+      "1.5 meters x 1.5 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "VEN-009",
+    "category": "venues",
+    "type": "true_false",
+    "prompt": "The Flume Tank is located at the Marine Institute of Memorial University.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p8"
+  },
+  {
+    "id": "VEN-010",
+    "category": "venues",
+    "type": "true_false",
+    "prompt": "The ice and wave tanks are located 3 km away from the flume tank.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p8"
+  },
+  {
+    "id": "T1-001",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "Where was the cold-water coral garden discovered that inspired Task 1?",
+    "choices": [
+      "Funk Island Deep marine refuge",
+      "Grand Banks",
+      "Conception Bay",
+      "Holyrood Bay"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p13"
+  },
+  {
+    "id": "T1-002",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What is the estimated area of the discovered coral garden?",
+    "choices": [
+      "Around 10,000 square meters",
+      "Around 5,000 square meters",
+      "Around 1,000 square meters",
+      "Around 50,000 square meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p13"
+  },
+  {
+    "id": "T1-003",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many basket stars must be collected in Task 1?",
+    "choices": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-004",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many points is each basket star worth when returned to the surface?",
+    "choices": [
+      "5 points each",
+      "10 points each",
+      "15 points each",
+      "20 points each"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-005",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many coral species must be collected in Task 1?",
+    "choices": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-006",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many points for collecting a coral by the substrate only?",
+    "choices": [
+      "10 points each",
+      "5 points each",
+      "15 points each",
+      "20 points each"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-007",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many points for collecting a coral NOT by the substrate?",
+    "choices": [
+      "5 points each",
+      "10 points each",
+      "15 points each",
+      "0 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-008",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What are basket stars simulated by in the competition?",
+    "choices": [
+      "O-balls with a ½-inch PVC base",
+      "Tennis balls with a steel base",
+      "Foam balls with a weighted base",
+      "Plastic spheres with magnets"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T1-009",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum weight of basket stars in water?",
+    "choices": [
+      "Less than 15 Newtons",
+      "Less than 10 Newtons",
+      "Less than 20 Newtons",
+      "Less than 25 Newtons"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T1-010",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What materials are coral species constructed from?",
+    "choices": [
+      "Colored chenille pipe cleaners attached to a 2-inch end cap with PVC base",
+      "Plastic branches attached to a metal base",
+      "Foam pieces attached to a weighted block",
+      "Wire mesh covered in fabric"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T1-011",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many points maximum for creating a 3D model autonomously via photogrammetry?",
+    "choices": [
+      "Up to 40 points",
+      "Up to 30 points",
+      "Up to 50 points",
+      "Up to 20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-012",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many points maximum for creating a 3D model manually via CAD?",
+    "choices": [
+      "Up to 30 points",
+      "Up to 40 points",
+      "Up to 20 points",
+      "Up to 50 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-013",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many targets (colored squares) are on the coral garden for 3D modeling?",
+    "choices": [
+      "Eight",
+      "Four",
+      "Six",
+      "Ten"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T1-014",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What size are the colored square targets on the coral garden?",
+    "choices": [
+      "10 cm x 10 cm",
+      "5 cm x 5 cm",
+      "15 cm x 15 cm",
+      "20 cm x 20 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p28"
+  },
+  {
+    "id": "T1-015",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What is the acceptable measurement tolerance for the coral garden length?",
+    "choices": [
+      "Within 5 cm",
+      "Within 10 cm",
+      "Within 2 cm",
+      "Within 1 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-016",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How long must companies maintain position over the coral garden at Worlds?",
+    "choices": [
+      "30 seconds",
+      "60 seconds",
+      "15 seconds",
+      "45 seconds"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p32"
+  },
+  {
+    "id": "T1-017",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What color is the coral garden transect area at Worlds painted?",
+    "choices": [
+      "Blue (inner square) and red (outer boundary)",
+      "Yellow (inner square) and orange (outer boundary)",
+      "Green (inner square) and white (outer boundary)",
+      "Black (inner square) and blue (outer boundary)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p31-32"
+  },
+  {
+    "id": "T1-018",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What is the size of the blue square transect area at Worlds?",
+    "choices": [
+      "50 cm",
+      "100 cm",
+      "25 cm",
+      "75 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p31"
+  },
+  {
+    "id": "T1-019",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "How many points for successfully flying a transect / maintaining position?",
+    "choices": [
+      "15 points",
+      "10 points",
+      "20 points",
+      "25 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T1-020",
+    "category": "task1_coral",
+    "type": "multiple_choice",
+    "prompt": "What is the total maximum points for Task 1?",
+    "choices": [
+      "85 points",
+      "100 points",
+      "75 points",
+      "90 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p27"
+  },
+  {
+    "id": "T2-001",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What invasive species must be counted in Task 2?",
+    "choices": [
+      "European Green crabs",
+      "Asian shore crabs",
+      "Chinese mitten crabs",
+      "Japanese spider crabs"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p33"
+  },
+  {
+    "id": "T2-002",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many points for identifying green crabs using image recognition?",
+    "choices": [
+      "15 points",
+      "10 points",
+      "5 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p33"
+  },
+  {
+    "id": "T2-003",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many points for manually counting European Green crabs?",
+    "choices": [
+      "5 points",
+      "10 points",
+      "15 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p33"
+  },
+  {
+    "id": "T2-004",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What two native crab species are included with the green crabs?",
+    "choices": [
+      "Rock crabs and Jonah crabs",
+      "Dungeness crabs and Blue crabs",
+      "Stone crabs and King crabs",
+      "Snow crabs and Spider crabs"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p35"
+  },
+  {
+    "id": "T2-005",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What size is the corrugated plastic sheet with crab images?",
+    "choices": [
+      "50 cm x 50 cm",
+      "30 cm x 30 cm",
+      "100 cm x 100 cm",
+      "25 cm x 25 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p34"
+  },
+  {
+    "id": "T2-006",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many points for uploading data to the Invasive Species Form?",
+    "choices": [
+      "5 points",
+      "10 points",
+      "15 points",
+      "3 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p33"
+  },
+  {
+    "id": "T2-007",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many survey points are on the iceberg perimeter?",
+    "choices": [
+      "Five",
+      "Four",
+      "Six",
+      "Three"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p33-34"
+  },
+  {
+    "id": "T2-008",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many points for surveying all five iceberg perimeter points?",
+    "choices": [
+      "10 points",
+      "5 points",
+      "15 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p34"
+  },
+  {
+    "id": "T2-009",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What is the tolerance for measuring iceberg keel depth for full points?",
+    "choices": [
+      "Within 5 cm",
+      "Within 10 cm",
+      "Within 2 cm",
+      "Within 15 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p34"
+  },
+  {
+    "id": "T2-010",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How deep are the iceberg perimeter numbers below the surface?",
+    "choices": [
+      "15 cm",
+      "10 cm",
+      "20 cm",
+      "25 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p36"
+  },
+  {
+    "id": "T2-011",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What range is the iceberg keel length?",
+    "choices": [
+      "Between 0.5 meters and 1.5 meters",
+      "Between 1 meter and 2 meters",
+      "Between 0.3 meters and 1 meter",
+      "Between 2 meters and 3 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p36"
+  },
+  {
+    "id": "T2-012",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What threat level is assigned if an iceberg passes more than 10 nautical miles from a platform?",
+    "choices": [
+      "Green",
+      "Yellow",
+      "Red",
+      "Orange"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p38"
+  },
+  {
+    "id": "T2-013",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What threat level is assigned if an iceberg passes between 5 and 10 nautical miles from a platform?",
+    "choices": [
+      "Yellow",
+      "Green",
+      "Red",
+      "Orange"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p38"
+  },
+  {
+    "id": "T2-014",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What threat level is assigned if an iceberg passes less than 5 nautical miles from a platform?",
+    "choices": [
+      "Red",
+      "Yellow",
+      "Green",
+      "Orange"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p38"
+  },
+  {
+    "id": "T2-015",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many oil platforms must be evaluated for iceberg threat level?",
+    "choices": [
+      "Four",
+      "Three",
+      "Five",
+      "Two"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p37"
+  },
+  {
+    "id": "T2-016",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What are the names of the four offshore oil platforms?",
+    "choices": [
+      "Hibernia, Sea Rose, Terra Nova, and Hebron",
+      "Atlantic, Pacific, Arctic, and Southern",
+      "North Star, South Star, East Star, and West Star",
+      "Alpha, Beta, Gamma, and Delta"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p37"
+  },
+  {
+    "id": "T2-017",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "At what keel depth percentage does an iceberg never threaten a platform (it grounds first)?",
+    "choices": [
+      "110% or greater than water depth",
+      "100% or greater than water depth",
+      "90% or greater than water depth",
+      "80% or greater than water depth"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p38"
+  },
+  {
+    "id": "T2-018",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many points for correctly reporting threat level to all four platforms?",
+    "choices": [
+      "10 points",
+      "15 points",
+      "5 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p34"
+  },
+  {
+    "id": "T2-019",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What distance defines the threat range for subsea assets?",
+    "choices": [
+      "Within 25 nautical miles",
+      "Within 10 nautical miles",
+      "Within 50 nautical miles",
+      "Within 5 nautical miles"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p38"
+  },
+  {
+    "id": "T2-020",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many points for simulating the acoustic release of the retrieval buoy?",
+    "choices": [
+      "10 points",
+      "5 points",
+      "15 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p34"
+  },
+  {
+    "id": "T2-021",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum weight of the lobster pot in water?",
+    "choices": [
+      "Less than 20 Newtons",
+      "Less than 15 Newtons",
+      "Less than 10 Newtons",
+      "Less than 25 Newtons"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p39"
+  },
+  {
+    "id": "T2-022",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What type of U-bolt is on the buoy anchor lid?",
+    "choices": [
+      "#310 U-bolt",
+      "#200 U-bolt",
+      "#500 U-bolt",
+      "#100 U-bolt"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p39"
+  },
+  {
+    "id": "T2-023",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many points for attaching a recovery line to the buoy anchor?",
+    "choices": [
+      "10 points",
+      "5 points",
+      "15 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p34"
+  },
+  {
+    "id": "T2-024",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum weight of the old eDNA sensor in water?",
+    "choices": [
+      "Less than 10 Newtons",
+      "Less than 15 Newtons",
+      "Less than 20 Newtons",
+      "Less than 5 Newtons"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p40"
+  },
+  {
+    "id": "T2-025",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What color is the designated area for the eDNA sensor painted?",
+    "choices": [
+      "Yellow",
+      "Blue",
+      "Orange",
+      "Red"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p40"
+  },
+  {
+    "id": "T2-026",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What size is the designated area for the eDNA sensor?",
+    "choices": [
+      "50 cm square",
+      "30 cm square",
+      "100 cm square",
+      "25 cm square"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p40"
+  },
+  {
+    "id": "T2-027",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "How many times must the camera biofouling inner sheet be rotated?",
+    "choices": [
+      "Three times around",
+      "Two times around",
+      "One time around",
+      "Four times around"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p42"
+  },
+  {
+    "id": "T2-028",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What two colors might appear through the camera biofouling window?",
+    "choices": [
+      "Orange and blue",
+      "Red and green",
+      "Yellow and purple",
+      "Black and white"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p42"
+  },
+  {
+    "id": "T2-029",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What is the size of the camera biofouling window?",
+    "choices": [
+      "5 cm x 5 cm",
+      "10 cm x 10 cm",
+      "3 cm x 3 cm",
+      "8 cm x 8 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p42"
+  },
+  {
+    "id": "T2-030",
+    "category": "task2_smartatlantic",
+    "type": "multiple_choice",
+    "prompt": "What is the total maximum points for Task 2?",
+    "choices": [
+      "135 points",
+      "150 points",
+      "100 points",
+      "125 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p34"
+  },
+  {
+    "id": "T3-001",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "What real-world wind farm inspired Task 3?",
+    "choices": [
+      "Hywind Tampen in Norway",
+      "Block Island Wind Farm in USA",
+      "Hornsea Wind Farm in UK",
+      "Dogger Bank Wind Farm in UK"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p19"
+  },
+  {
+    "id": "T3-002",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How many floating wind turbines does Hywind Tampen use?",
+    "choices": [
+      "11",
+      "8",
+      "15",
+      "20"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p19"
+  },
+  {
+    "id": "T3-003",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "What percentage of annual power demand does Hywind Tampen provide to the platforms?",
+    "choices": [
+      "35%",
+      "25%",
+      "50%",
+      "75%"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p19"
+  },
+  {
+    "id": "T3-004",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "What color is the orange PVC pipe at the bottom of the micropile designated location?",
+    "choices": [
+      "Orange",
+      "Yellow",
+      "Blue",
+      "Red"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T3-005",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How many points for placing the bubble curtain around the designated location?",
+    "choices": [
+      "10 points",
+      "5 points",
+      "15 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T3-006",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "What material is the bubble curtain device constructed from?",
+    "choices": [
+      "½-inch PEX tubing and rope",
+      "PVC pipe and wire",
+      "Rubber hose and chain",
+      "Flexible plastic and weights"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T3-007",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How is the micropile lowered from the surface?",
+    "choices": [
+      "By hand by company members at the side of the pool",
+      "By the ROV carrying it down",
+      "Using a mechanical winch",
+      "Dropped from the surface"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p44"
+  },
+  {
+    "id": "T3-008",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "What is the penalty for each time the ROV touches the micropile before installation?",
+    "choices": [
+      "5 points, up to 10 points total",
+      "3 points, up to 6 points total",
+      "10 points, up to 20 points total",
+      "2 points, up to 4 points total"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p44"
+  },
+  {
+    "id": "T3-009",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How long is the surface PVC pipe used to extend reach for micropile guidance?",
+    "choices": [
+      "3.1 meters",
+      "2 meters",
+      "4 meters",
+      "5 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p44"
+  },
+  {
+    "id": "T3-010",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "Within what distance of the side of the pool will the micropile designated location be?",
+    "choices": [
+      "Within 2 meters",
+      "Within 3 meters",
+      "Within 1 meter",
+      "Within 5 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p44"
+  },
+  {
+    "id": "T3-011",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How many points for pulling the pin to release the micropile?",
+    "choices": [
+      "10 points",
+      "5 points",
+      "15 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T3-012",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How many points for retrieving the power connector from the wind farm subsea station?",
+    "choices": [
+      "5 points",
+      "10 points",
+      "15 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T3-013",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How far from the micropile is the waypoint located?",
+    "choices": [
+      "Approximately 40 cm",
+      "Approximately 20 cm",
+      "Approximately 60 cm",
+      "Approximately 100 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p45"
+  },
+  {
+    "id": "T3-014",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How many points for laying the power cable through the waypoint?",
+    "choices": [
+      "10 points",
+      "5 points",
+      "15 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T3-015",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How many points for removing the cover from the oil platform port?",
+    "choices": [
+      "5 points",
+      "10 points",
+      "15 points",
+      "3 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T3-016",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How many points for installing the power connector into the oil platform port?",
+    "choices": [
+      "10 points",
+      "5 points",
+      "15 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T3-017",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "How long is the wire cable connecting the wind farm platform to the power connector?",
+    "choices": [
+      "4 meters",
+      "2 meters",
+      "3 meters",
+      "5 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p45"
+  },
+  {
+    "id": "T3-018",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "What type of fastening is used for the power connector in the port?",
+    "choices": [
+      "Velcro (hooks and loops)",
+      "Magnets",
+      "Snap clips",
+      "Screws"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p46"
+  },
+  {
+    "id": "T3-019",
+    "category": "task3_windpower",
+    "type": "true_false",
+    "prompt": "The oil platform port cover is considered debris and must be recovered or under ROV control.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p46"
+  },
+  {
+    "id": "T3-020",
+    "category": "task3_windpower",
+    "type": "multiple_choice",
+    "prompt": "What is the total maximum points for Task 3?",
+    "choices": [
+      "60 points",
+      "75 points",
+      "50 points",
+      "80 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p43"
+  },
+  {
+    "id": "T4-001",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What NSF-funded project inspired the MATE Floats 2026 task?",
+    "choices": [
+      "GO-BGC Project",
+      "Argo Program",
+      "Ocean Observing Initiative",
+      "NOAA Deep Sea Coral Project"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p21"
+  },
+  {
+    "id": "T4-002",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How many GO-BGC floats is the project targeting to deploy?",
+    "choices": [
+      "500",
+      "300",
+      "1000",
+      "750"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p21"
+  },
+  {
+    "id": "T4-003",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What two depths must the float maintain during a vertical profile?",
+    "choices": [
+      "2.5 meters and 40 cm",
+      "3 meters and 50 cm",
+      "2 meters and 30 cm",
+      "4 meters and 1 meter"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p47"
+  },
+  {
+    "id": "T4-004",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How long must the float maintain each depth?",
+    "choices": [
+      "30 seconds",
+      "60 seconds",
+      "15 seconds",
+      "45 seconds"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p47"
+  },
+  {
+    "id": "T4-005",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What is the depth tolerance for the 2.5 meter hold?",
+    "choices": [
+      "+/- 33 cm (2.17m to 2.83m)",
+      "+/- 25 cm",
+      "+/- 50 cm",
+      "+/- 10 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49-50"
+  },
+  {
+    "id": "T4-006",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How many vertical profiles must the float complete?",
+    "choices": [
+      "Two",
+      "One",
+      "Three",
+      "Four"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p47"
+  },
+  {
+    "id": "T4-007",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What is the penalty for the float breaking the surface or contacting the ice?",
+    "choices": [
+      "5 point penalty per profile",
+      "10 point penalty per profile",
+      "3 point penalty per profile",
+      "Disqualification"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p47"
+  },
+  {
+    "id": "T4-008",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How many points for designing and building a float?",
+    "choices": [
+      "5 points",
+      "10 points",
+      "15 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p47"
+  },
+  {
+    "id": "T4-009",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How many points for the float communicating with the station before descending?",
+    "choices": [
+      "5 points",
+      "10 points",
+      "3 points",
+      "15 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p47"
+  },
+  {
+    "id": "T4-010",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How many points for completing each vertical profile?",
+    "choices": [
+      "10 points each",
+      "5 points each",
+      "15 points each",
+      "20 points each"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p47"
+  },
+  {
+    "id": "T4-011",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What must the float use to change depth?",
+    "choices": [
+      "A buoyancy engine",
+      "Thrusters",
+      "Propellers",
+      "Jet propulsion"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p48"
+  },
+  {
+    "id": "T4-012",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum height of the float?",
+    "choices": [
+      "Less than 1 meter",
+      "Less than 0.5 meter",
+      "Less than 1.5 meters",
+      "Less than 2 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p53"
+  },
+  {
+    "id": "T4-013",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum diameter/width of the float?",
+    "choices": [
+      "Less than 18 cm",
+      "Less than 25 cm",
+      "Less than 15 cm",
+      "Less than 30 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p53"
+  },
+  {
+    "id": "T4-014",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How often must the float transmit data packets?",
+    "choices": [
+      "Every 5 seconds",
+      "Every 10 seconds",
+      "Every 2 seconds",
+      "Every 15 seconds"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p50"
+  },
+  {
+    "id": "T4-015",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How many sequential data packets at proper depth are needed to prove 30-second hold?",
+    "choices": [
+      "Seven (7)",
+      "Six (6)",
+      "Ten (10)",
+      "Five (5)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p50"
+  },
+  {
+    "id": "T4-016",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What data must be included in each transmitted data packet?",
+    "choices": [
+      "Company number, time data, and pressure/depth data",
+      "Only depth data",
+      "Only time data",
+      "Company name and location"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "T4-017",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What units must pressure data be displayed in?",
+    "choices": [
+      "Pascals (pa) or kilopascals (kpa)",
+      "PSI or bar",
+      "Atmospheres",
+      "Any unit is acceptable"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "T4-018",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What units must depth data be displayed in?",
+    "choices": [
+      "Meters (m) or centimeters (cm)",
+      "Feet or inches",
+      "Fathoms",
+      "Any unit is acceptable"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p49"
+  },
+  {
+    "id": "T4-019",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How is the data graphed after recovery?",
+    "choices": [
+      "Depth over time",
+      "Pressure over temperature",
+      "Speed over distance",
+      "Voltage over current"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p23"
+  },
+  {
+    "id": "T4-020",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "How many points for graphing depth over time?",
+    "choices": [
+      "10 points",
+      "5 points",
+      "15 points",
+      "20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p47"
+  },
+  {
+    "id": "T4-021",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What is the total maximum points for Task 4?",
+    "choices": [
+      "70 points",
+      "60 points",
+      "80 points",
+      "50 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p48"
+  },
+  {
+    "id": "T4-022",
+    "category": "task4_float",
+    "type": "multiple_choice",
+    "prompt": "What minimum size feature must floats have for MATE ROV recovery?",
+    "choices": [
+      "At least 5 cm wide and protruding 5 cm from the float",
+      "At least 3 cm wide and protruding 3 cm",
+      "At least 10 cm wide and protruding 10 cm",
+      "At least 2 cm wide and protruding 2 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p54"
+  },
+  {
+    "id": "T4-023",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "Floats may have an airline or rope connected to the surface.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual p53"
+  },
+  {
+    "id": "T4-024",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "Floats may include cameras onboard.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-002"
+  },
+  {
+    "id": "T4-025",
+    "category": "task4_float",
+    "type": "true_false",
+    "prompt": "At the World Championship, the MATE ROV will recover the float from under the ice.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p51"
+  },
+  {
+    "id": "ELEC-001",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What nominal voltage must EXPLORER class ROV systems operate at?",
+    "choices": [
+      "48 VDC",
+      "24 VDC",
+      "12 VDC",
+      "120 VAC"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-002E"
+  },
+  {
+    "id": "ELEC-002",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum current allowed for EXPLORER class ROVs?",
+    "choices": [
+      "30 amps at 48 volts",
+      "20 amps at 48 volts",
+      "40 amps at 48 volts",
+      "15 amps at 48 volts"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-009E"
+  },
+  {
+    "id": "ELEC-003",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What type of Anderson connector must be used for the main power connection?",
+    "choices": [
+      "Anderson SBS50BLU",
+      "Anderson PowerPole 45",
+      "Anderson SB50",
+      "Anderson PP75"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-011E"
+  },
+  {
+    "id": "ELEC-004",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What brand of inline fuse must be used?",
+    "choices": [
+      "Littelfuse",
+      "Bussmann",
+      "Cooper",
+      "Any brand is acceptable"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-001E"
+  },
+  {
+    "id": "ELEC-005",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum distance from the Anderson connector to the Littelfuse?",
+    "choices": [
+      "30 cm",
+      "50 cm",
+      "20 cm",
+      "100 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-010E"
+  },
+  {
+    "id": "ELEC-006",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "Where must voltage conversion from 48V occur?",
+    "choices": [
+      "On board the ROV",
+      "In the surface control box",
+      "At the power supply",
+      "In the tether"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-003E, ELEC-005E"
+  },
+  {
+    "id": "ELEC-007",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "ESCs and H-bridges are allowed on the surface.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-003E"
+  },
+  {
+    "id": "ELEC-008",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "Voltage may be increased above 48 volts nominal anywhere in the ROV system.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-006E"
+  },
+  {
+    "id": "ELEC-009",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What fuse sizes are available for EXPLORER class?",
+    "choices": [
+      "20 amp, 25 amp, and 30 amp",
+      "10 amp, 15 amp, and 20 amp",
+      "25 amp, 30 amp, and 40 amp",
+      "15 amp, 20 amp, and 25 amp"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p77"
+  },
+  {
+    "id": "ELEC-010",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "How is the proper fuse size determined for 2026?",
+    "choices": [
+      "Measure Full Load Amps (FLA) in water and select the next standard size above FLA",
+      "Add up all component current ratings",
+      "Multiply total current by 150%",
+      "Use the maximum allowed fuse size"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p76-77"
+  },
+  {
+    "id": "ELEC-011",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What color is the 20 amp JCASE fuse?",
+    "choices": [
+      "Blue",
+      "White",
+      "Pink",
+      "Yellow"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p77"
+  },
+  {
+    "id": "ELEC-012",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What color is the 25 amp JCASE fuse?",
+    "choices": [
+      "White",
+      "Blue",
+      "Pink",
+      "Green"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p77"
+  },
+  {
+    "id": "ELEC-013",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What color is the 30 amp JCASE fuse?",
+    "choices": [
+      "Pink",
+      "White",
+      "Blue",
+      "Red"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p77"
+  },
+  {
+    "id": "ELEC-014",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "How many replacement fuses are allowed during a product demonstration?",
+    "choices": [
+      "One",
+      "Two",
+      "Three",
+      "Unlimited"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-010E"
+  },
+  {
+    "id": "ELEC-015",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "Taping a connection with electrical tape only constitutes a sealed connection.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-018E"
+  },
+  {
+    "id": "ELEC-016",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "Disposable motors (exposed motors with no waterproofing) are permitted.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-019E"
+  },
+  {
+    "id": "ELEC-017",
+    "category": "electrical",
+    "type": "true_false",
+    "prompt": "Onboard electrical power (batteries) is allowed on the primary ROV.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-020E"
+  },
+  {
+    "id": "ELEC-018",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "How quickly must an ROV system stop functioning after disconnection from the surface supply?",
+    "choices": [
+      "Less than 5 seconds",
+      "Less than 10 seconds",
+      "Less than 3 seconds",
+      "Less than 1 second"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-021E"
+  },
+  {
+    "id": "ELEC-019",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What standard must surface control box guards/shields meet when ROV is in use?",
+    "choices": [
+      "IP-30 standards (<2.5 mm)",
+      "IP-20 standards (<12.5 mm)",
+      "IP-40 standards (<1 mm)",
+      "IP-10 standards (<25 mm)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-023E"
+  },
+  {
+    "id": "ELEC-020",
+    "category": "electrical",
+    "type": "multiple_choice",
+    "prompt": "What is the voltage and amperage limit for independent sensors?",
+    "choices": [
+      "12 volts, 3 amps",
+      "24 volts, 5 amps",
+      "5 volts, 1 amp",
+      "48 volts, 10 amps"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-IS-001"
+  },
+  {
+    "id": "NRD-001",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum voltage for the vertical profiling float?",
+    "choices": [
+      "12 VDC",
+      "24 VDC",
+      "48 VDC",
+      "5 VDC"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-001"
+  },
+  {
+    "id": "NRD-002",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum amperage for the vertical profiling float?",
+    "choices": [
+      "5 amps",
+      "3 amps",
+      "10 amps",
+      "1 amp"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-001"
+  },
+  {
+    "id": "NRD-003",
+    "category": "non_rov_device",
+    "type": "true_false",
+    "prompt": "The float can be powered from the surface.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-001"
+  },
+  {
+    "id": "NRD-004",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What battery types are allowed for non-ROV devices?",
+    "choices": [
+      "NiMH and AGM only",
+      "LiPo and Li-ion only",
+      "Alkaline only",
+      "Any battery type"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-003"
+  },
+  {
+    "id": "NRD-005",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum fuse size for a NiMH AA battery?",
+    "choices": [
+      "2.0 A",
+      "5.0 A",
+      "1.0 A",
+      "3.0 A"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p74"
+  },
+  {
+    "id": "NRD-006",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum fuse size for NiMH C or D batteries?",
+    "choices": [
+      "5.0 A",
+      "2.0 A",
+      "10.0 A",
+      "3.0 A"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p74"
+  },
+  {
+    "id": "NRD-007",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum fuse size for a NiMH 9-volt battery?",
+    "choices": [
+      "200 mA",
+      "500 mA",
+      "1 A",
+      "100 mA"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p74"
+  },
+  {
+    "id": "NRD-008",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum distance from battery positive terminal to fuse?",
+    "choices": [
+      "5 cm",
+      "10 cm",
+      "15 cm",
+      "30 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-004"
+  },
+  {
+    "id": "NRD-009",
+    "category": "non_rov_device",
+    "type": "multiple_choice",
+    "prompt": "What is the minimum diameter of a pressure relief hole on a float enclosure?",
+    "choices": [
+      "2.5 cm",
+      "1.5 cm",
+      "3.0 cm",
+      "1.0 cm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-006"
+  },
+  {
+    "id": "NRD-010",
+    "category": "non_rov_device",
+    "type": "true_false",
+    "prompt": "Pressure release valves are acceptable for float enclosures.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual ELEC-NRD-006"
+  },
+  {
+    "id": "MECH-001",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum ROV weight in air?",
+    "choices": [
+      "35 kg",
+      "25 kg",
+      "40 kg",
+      "30 kg"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-002"
+  },
+  {
+    "id": "MECH-002",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "How many points for an ROV weighing less than 18 kg?",
+    "choices": [
+      "+10 points",
+      "+5 points",
+      "+15 points",
+      "+20 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p26"
+  },
+  {
+    "id": "MECH-003",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "How many points for an ROV weighing 18.01 kg to 25 kg?",
+    "choices": [
+      "+5 points",
+      "+10 points",
+      "+0 points",
+      "+3 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p26"
+  },
+  {
+    "id": "MECH-004",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "How many points for an ROV weighing 25.01 kg to 35 kg?",
+    "choices": [
+      "+0 points",
+      "+5 points",
+      "-5 points",
+      "+3 points"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual p26"
+  },
+  {
+    "id": "MECH-005",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum operating depth ROVs must be capable of at Worlds?",
+    "choices": [
+      "4 meters",
+      "3 meters",
+      "5 meters",
+      "6 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-003E"
+  },
+  {
+    "id": "MECH-006",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "What depth must electronics housings be capable of operating to at Worlds?",
+    "choices": [
+      "5 meters",
+      "4 meters",
+      "3 meters",
+      "10 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-001"
+  },
+  {
+    "id": "MECH-007",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum distance from the side of the pool for product demonstration tasks?",
+    "choices": [
+      "10 meters",
+      "5 meters",
+      "15 meters",
+      "20 meters"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-003E"
+  },
+  {
+    "id": "MECH-008",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "How far must propeller shrouds extend in front of and behind the propeller?",
+    "choices": [
+      "At least 2 mm",
+      "At least 5 mm",
+      "At least 1 mm",
+      "At least 10 mm"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-006"
+  },
+  {
+    "id": "MECH-009",
+    "category": "mechanical",
+    "type": "multiple_choice",
+    "prompt": "What IP standard must thruster guards meet?",
+    "choices": [
+      "IP-20 (<12.5 mm mesh)",
+      "IP-30 (<2.5 mm mesh)",
+      "IP-10 (<25 mm mesh)",
+      "IP-40 (<1 mm mesh)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-006"
+  },
+  {
+    "id": "MECH-010",
+    "category": "mechanical",
+    "type": "true_false",
+    "prompt": "Powered winches or cranes may be used for ROV launch and recovery.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual MECH-004"
+  },
+  {
+    "id": "MECH-011",
+    "category": "mechanical",
+    "type": "true_false",
+    "prompt": "Sharp edges ('sharps') are allowed on the ROV.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual MECH-007"
+  },
+  {
+    "id": "MECH-012",
+    "category": "mechanical",
+    "type": "true_false",
+    "prompt": "Glass is allowed on the pool deck.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual MECH-007"
+  },
+  {
+    "id": "MECH-013",
+    "category": "mechanical",
+    "type": "true_false",
+    "prompt": "Gear assemblies must be fully shrouded to IP-20 standards.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual MECH-008"
+  },
+  {
+    "id": "FLUID-001",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What is the only allowed hydraulic fluid?",
+    "choices": [
+      "Water only",
+      "Hydraulic oil",
+      "Mineral oil",
+      "Vegetable oil"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-001"
+  },
+  {
+    "id": "FLUID-002",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum hydraulic pressure allowed?",
+    "choices": [
+      "10.33 bars (150 psig)",
+      "6.89 bars (100 psig)",
+      "13.79 bars (200 psig)",
+      "2.75 bars (40 psig)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-002"
+  },
+  {
+    "id": "FLUID-003",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What is the allowed pneumatic fluid?",
+    "choices": [
+      "Compressed air or inert gas only",
+      "Oxygen",
+      "CO2 only",
+      "Any gas"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-005"
+  },
+  {
+    "id": "FLUID-004",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum pneumatic pressure allowed?",
+    "choices": [
+      "2.75 bars (40 psig)",
+      "5.5 bars (80 psig)",
+      "10.33 bars (150 psig)",
+      "1.38 bars (20 psig)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-006"
+  },
+  {
+    "id": "FLUID-005",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What pressure rating must hydraulic components be rated for minimum?",
+    "choices": [
+      "Two (2) times the maximum supply pressure",
+      "One and a half (1.5) times the maximum supply pressure",
+      "Three (3) times the maximum supply pressure",
+      "Equal to the maximum supply pressure"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-003"
+  },
+  {
+    "id": "FLUID-006",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What pressure rating must pneumatic components be rated for minimum?",
+    "choices": [
+      "Two and a half (2.5) times the maximum supply pressure",
+      "Two (2) times the maximum supply pressure",
+      "Three (3) times the maximum supply pressure",
+      "One and a half (1.5) times the maximum supply pressure"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-007"
+  },
+  {
+    "id": "FLUID-007",
+    "category": "fluid_power",
+    "type": "true_false",
+    "prompt": "Pressurized cylinders (SCUBA tanks) are allowed.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual FLUID-009"
+  },
+  {
+    "id": "FLUID-008",
+    "category": "fluid_power",
+    "type": "true_false",
+    "prompt": "Electronic housings may be pressurized.",
+    "choices": [
+      "True",
+      "False"
+    ],
+    "correctIndex": 1,
+    "graded": true,
+    "explanation": "Manual FLUID-010"
+  },
+  {
+    "id": "FLUID-009",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What score must be achieved on the fluid power quiz?",
+    "choices": [
+      "100%",
+      "80%",
+      "90%",
+      "70%"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-013"
+  },
+  {
+    "id": "FLUID-010",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What is the maximum total storage capacity for pressure accumulators on the ROV?",
+    "choices": [
+      "1.25 L",
+      "2.0 L",
+      "0.5 L",
+      "3.0 L"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-012"
+  },
+  {
+    "id": "FLUID-011",
+    "category": "fluid_power",
+    "type": "multiple_choice",
+    "prompt": "What size hole is required for unpressurized air containers?",
+    "choices": [
+      "At least ¼-inch (6.35 mm)",
+      "At least ½-inch (12.7 mm)",
+      "At least ⅛-inch (3.2 mm)",
+      "At least 1-inch (25.4 mm)"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual FLUID-011"
+  },
+  {
+    "id": "OPER-001",
+    "category": "operations",
+    "type": "multiple_choice",
+    "prompt": "How many people may operate on the pool deck during product demonstration?",
+    "choices": [
+      "At least 3 but not more than 6",
+      "At least 2 but not more than 4",
+      "At least 4 but not more than 8",
+      "Exactly 5"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual OPER-007"
+  },
+  {
+    "id": "OPER-002",
+    "category": "operations",
+    "type": "multiple_choice",
+    "prompt": "What temperature range must ROV systems function in?",
+    "choices": [
+      "-2°C to 30°C",
+      "0°C to 25°C",
+      "5°C to 35°C",
+      "-5°C to 40°C"
+    ],
+    "correctIndex": 0,
+    "graded": true,
+    "explanation": "Manual OPER-002"
+  }
