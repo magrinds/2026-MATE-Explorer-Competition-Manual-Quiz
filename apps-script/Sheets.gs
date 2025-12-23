@@ -1,3 +1,6 @@
+const RESULTS_SHEET_NAME = "Results";
+const ANSWERLOG_SHEET_NAME = "Answer Log";
+
 function setupSheets_(config) {
   const results = SpreadsheetApp.openById(config.resultsSpreadsheetId);
   getOrCreateSheet_(results, RESULTS_SHEET_NAME, [
@@ -35,7 +38,7 @@ function setupSheets_(config) {
 function appendResultsRow_(config, attempt) {
   const ss = SpreadsheetApp.openById(config.resultsSpreadsheetId);
   const sheet = ss.getSheetByName(RESULTS_SHEET_NAME);
-  if (!sheet) throw new Error("Missing Results sheet. Run setup().");
+  if (!sheet) throw new Error("Missing Results sheet.");
 
   sheet.appendRow([
     attempt.startedAt,
@@ -57,7 +60,7 @@ function appendResultsRow_(config, attempt) {
 function updateResultsRow_(config, state, opts) {
   const ss = SpreadsheetApp.openById(config.resultsSpreadsheetId);
   const sheet = ss.getSheetByName(RESULTS_SHEET_NAME);
-  if (!sheet) throw new Error("Missing Results sheet. Run setup().");
+  if (!sheet) throw new Error("Missing Results sheet.");
 
   const endedAt = opts.status === "in_progress" ? "" : new Date();
   const gradedAnswered = state.counts.gradedAnswered || 0;
@@ -76,7 +79,7 @@ function updateResultsRow_(config, state, opts) {
 function appendAnswerLogRow_(config, entry) {
   const ss = SpreadsheetApp.openById(config.answerLogSpreadsheetId);
   const sheet = ss.getSheetByName(ANSWERLOG_SHEET_NAME);
-  if (!sheet) throw new Error("Missing Answer Log sheet. Run setup().");
+  if (!sheet) throw new Error("Missing Answer Log sheet.");
 
   const q = entry.question;
   const evaluation = entry.evaluation;

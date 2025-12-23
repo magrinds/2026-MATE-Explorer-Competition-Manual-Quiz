@@ -1,15 +1,10 @@
 const APP_TITLE = "2026 MATE ROV Explorer Manual Quiz";
 
-// Option A: hard-code spreadsheet IDs here.
-// Option B (recommended): set Script Properties instead:
-// - RESULTS_SPREADSHEET_ID
-// - ANSWERLOG_SPREADSHEET_ID
 const DEFAULT_RESULTS_SPREADSHEET_ID = "1hNJlBLBhX546lmGQaiVgdS9dtMAqm-RUj-OdmkxnBRQ";
 const DEFAULT_ANSWERLOG_SPREADSHEET_ID = "170CwUljmhNDYFoxl2Q9zueiSlejYnHPAyiJsmwA9JQU";
 
 const RESULTS_SHEET_NAME = "Results";
 const ANSWERLOG_SHEET_NAME = "Answer Log";
-
 const QUIZ_LENGTH = 50;
 
 function doGet() {
@@ -17,10 +12,6 @@ function doGet() {
     .evaluate()
     .setTitle(APP_TITLE)
     .setXFrameOptionsMode(HtmlService.XFrameOptionsMode.ALLOWALL);
-}
-
-function include(filename) {
-  return HtmlService.createHtmlOutputFromFile(filename).getContent();
 }
 
 function getAppConfig() {
@@ -43,7 +34,6 @@ function startAttempt(studentName, workDescription) {
   const config = getConfig_();
   const attemptId = Utilities.getUuid();
   const startedAt = new Date();
-
   const questionsInternal = buildAttemptQuestions_(workDescription, QUIZ_LENGTH);
   const resultsRow = appendResultsRow_(config, {
     attemptId: attemptId,
@@ -64,8 +54,6 @@ function startAttempt(studentName, workDescription) {
     answeredIds: [],
     counts: { answered: 0, gradedAnswered: 0, correct: 0 },
     results: {
-      spreadsheetId: config.resultsSpreadsheetId,
-      sheetName: RESULTS_SHEET_NAME,
       row: resultsRow,
     },
   };
@@ -87,7 +75,7 @@ function submitAnswer(attemptId, questionId, response) {
   if (state.status !== "in_progress") throw new Error("This attempt is not in progress.");
 
   const question = state.questionsInternal.find((q) => q.id === questionId);
-  if (!question) throw new Error("Question not found in this attempt.");
+  if (!question) throw new Error("Question not found.");
   if (state.answeredIds.indexOf(questionId) !== -1) throw new Error("Question already answered.");
 
   const graded = question.graded !== false;
@@ -127,7 +115,6 @@ function finalizeAttempt(attemptId, status) {
   const config = getConfig_();
   const state = loadAttemptState_(attemptId);
   if (!state) throw new Error("Attempt not found or expired.");
-
   if (state.status === "completed" || state.status === "quit") {
     return { status: state.status, counts: getCountsForClient_(state) };
   }
@@ -139,32 +126,6 @@ function finalizeAttempt(attemptId, status) {
   saveAttemptState_(attemptId, state);
 
   return { status: state.status, counts: getCountsForClient_(state) };
-}
-
-function abandonStaleAttempts(hoursOld) {
-  hoursOld = Number(hoursOld || 24);
-  const cutoff = Date.now() - hoursOld * 60 * 60 * 1000;
-  const props = PropertiesService.getScriptProperties();
-  const all = props.getProperties();
-  let marked = 0;
-
-  Object.keys(all).forEach((k) => {
-    if (!k.startsWith("attempt:")) return;
-    try {
-      const state = JSON.parse(all[k]);
-      if (state.status !== "in_progress") return;
-      const started = Date.parse(state.startedAt);
-      if (!started || started >= cutoff) return;
-      state.status = "abandoned";
-      state.endedAt = new Date().toISOString();
-      props.setProperty(k, JSON.stringify(state));
-      marked += 1;
-    } catch (e) {
-      // ignore
-    }
-  });
-
-  return { marked: marked };
 }
 
 function getConfig_() {
@@ -209,9 +170,7 @@ function sanitizeQuestionForClient_(q) {
 function getCountsForClient_(state) {
   const gradedAnswered = state.counts.gradedAnswered || 0;
   const correct = state.counts.correct || 0;
-  const percentCorrect = gradedAnswered
-    ? Math.round((correct / gradedAnswered) * 1000) / 10
-    : 0;
+  const percentCorrect = gradedAnswered ? Math.round((correct / gradedAnswered) * 1000) / 10 : 0;
 
   return {
     answered: state.counts.answered || 0,
@@ -244,4 +203,3 @@ function evaluateResponse_(question, response) {
 
   throw new Error("Unsupported question type: " + question.type);
 }
-
