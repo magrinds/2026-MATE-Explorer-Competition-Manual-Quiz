@@ -1,0 +1,96 @@
+{
+  "safety": [
+    {
+      "id": "SF-050",
+      "type": "true_false",
+      "prompt": "Hydraulic fluid must be water only.",
+      "truth": true,
+      "source": "FLUID-001"
+    },
+    {
+      "id": "SF-013",
+      "type": "multiple_choice",
+      "prompt": "If disconnected from the surface supply, the ROV must stop functioning in:",
+      "choices": [
+        "Less than 5 seconds",
+        "Less than 30 seconds",
+        "Less than 2 minutes",
+        "Any time"
+      ],
+      "correctIndex": 0,
+      "source": "ELEC-021E"
+    }
+  ],
+  "new_2026": [
+    {
+      "id": "N26-001",
+      "type": "multiple_choice",
+      "prompt": "Which venues are included for Worlds in 2026?",
+      "choices": [
+        "Ice tank, wave tank, and flume tank",
+        "Ice tank only",
+        "Wave tank only",
+        "Open ocean only"
+      ],
+      "correctIndex": 0,
+      "source": "Manual p9"
+    },
+    {
+      "id": "N26-004",
+      "type": "true_false",
+      "prompt": "Pilots are penalized for looking into the pool while using a camera during the Worlds product demos.",
+      "truth": true,
+      "source": "CCC-004E"
+    }
+  ],
+  "mission_tasks": [
+    {
+      "id": "MT-002",
+      "type": "multiple_choice",
+      "prompt": "Task 1 includes creating what type of product?",
+      "choices": [
+        "A 3D image of the coral garden (autonomously or manually via CAD)",
+        "A 3D printed replacement thruster housing",
+        "A 3D map of the wave tank floor",
+        "A 3D model of the flume tank current profile"
+      ],
+      "correctIndex": 0,
+      "source": "Manual p24"
+    },
+    {
+      "id": "MT-009",
+      "type": "multiple_choice",
+      "prompt": "Task 2 includes replacing which item and connecting it where?",
+      "choices": [
+        "An eDNA sensor, connecting the new sensor to the Holyrood subsea observatory",
+        "A thruster, connecting it to the surface AC outlet",
+        "A fuse, connecting it to a laptop USB port",
+        "A buoy, connecting it to the wave generator"
+      ],
+      "correctIndex": 0,
+      "source": "Manual p24"
+    }
+  ],
+  "general": [
+    {
+      "id": "GEN-001",
+      "type": "multiple_choice",
+      "prompt": "Which form must Explorer companies bring to the onsite safety inspection at Worlds?",
+      "choices": [
+        "JSEA",
+        "SID",
+        "Product Demo Checklist",
+        "Travel Plan"
+      ],
+      "correctIndex": 0,
+      "source": "Safety notes"
+    },
+    {
+      "id": "GEN-002",
+      "type": "true_false",
+      "prompt": "Every device plugged into the provided AC outlet must be documented on a SID.",
+      "truth": true,
+      "source": "CCC-004E"
+    }
+  ]
+}

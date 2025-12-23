@@ -35,6 +35,7 @@ function startAttempt(studentName, workDescription) {
   const attemptId = Utilities.getUuid();
   const startedAt = new Date();
   const questionsInternal = buildAttemptQuestions_(workDescription, QUIZ_LENGTH);
+  const totalQuestions = questionsInternal.length;
   const resultsRow = appendResultsRow_(config, {
     attemptId: attemptId,
     startedAt: startedAt,
@@ -53,6 +54,8 @@ function startAttempt(studentName, workDescription) {
     questionsInternal: questionsInternal,
     answeredIds: [],
     counts: { answered: 0, gradedAnswered: 0, correct: 0 },
+    totalQuestions: totalQuestions,
+    answers: {},
     results: {
       row: resultsRow,
     },
@@ -76,24 +79,44 @@ function submitAnswer(attemptId, questionId, response) {
 
   const question = state.questionsInternal.find((q) => q.id === questionId);
   if (!question) throw new Error("Question not found.");
-  if (state.answeredIds.indexOf(questionId) !== -1) throw new Error("Question already answered.");
+
+  const existingAnswer = state.answers ? state.answers[questionId] : null;
+  if (existingAnswer && existingAnswer.isCorrect) throw new Error("Question already answered.");
 
   const graded = question.graded !== false;
   const evaluation = evaluateResponse_(question, response);
 
-  state.answeredIds.push(questionId);
-  state.counts.answered += 1;
-  if (graded) {
-    state.counts.gradedAnswered += 1;
-    if (evaluation.isCorrect) state.counts.correct += 1;
+  state.answers = state.answers || {};
+  const firstAttempt = !existingAnswer;
+  const firstAttemptCorrect = firstAttempt
+    ? evaluation.isCorrect
+    : !!(existingAnswer && existingAnswer.firstAttemptCorrect);
+  if (firstAttempt) {
+    state.answeredIds.push(questionId);
+    state.counts.answered += 1;
+    if (graded) {
+      state.counts.gradedAnswered += 1;
+      if (evaluation.isCorrect) state.counts.correct += 1;
+    }
   }
+
+  state.answers[questionId] = {
+    response: String(response || ""),
+    graded: graded,
+    isCorrect: evaluation.isCorrect,
+    correctAnswerText: evaluation.correctAnswerText || "",
+    firstAttemptCorrect: firstAttemptCorrect,
+  };
+
+  const answerIndex = state.answeredIds.indexOf(questionId);
+  const questionNumber = answerIndex >= 0 ? answerIndex + 1 : state.answeredIds.length;
 
   appendAnswerLogRow_(config, {
     attemptId: state.attemptId,
     studentName: state.studentName,
     workDescription: state.workDescription,
-    questionNumber: state.answeredIds.length,
-    totalQuestions: state.questionsInternal.length,
+    questionNumber: questionNumber,
+    totalQuestions: state.totalQuestions,
     question: question,
     response: response,
     evaluation: evaluation,
@@ -153,6 +176,7 @@ function sanitizeAttemptForClient_(state) {
     workDescription: state.workDescription,
     counts: getCountsForClient_(state),
     questions: state.questionsInternal.map((q) => sanitizeQuestionForClient_(q)),
+    answers: state.answers || {},
   };
 }
 
@@ -164,6 +188,7 @@ function sanitizeQuestionForClient_(q) {
     prompt: q.prompt,
     choices: q.choices || null,
     graded: q.graded !== false,
+    correctIndex: typeof q.correctIndex !== "undefined" ? q.correctIndex : null,
   };
 }
 
@@ -177,7 +202,7 @@ function getCountsForClient_(state) {
     gradedAnswered: gradedAnswered,
     correct: correct,
     percentCorrect: percentCorrect,
-    totalQuestions: state.questionsInternal.length,
+    totalQuestions: state.totalQuestions || state.questionsInternal.length,
   };
 }
 
@@ -202,4 +227,72 @@ function evaluateResponse_(question, response) {
   }
 
   throw new Error("Unsupported question type: " + question.type);
+}
+
+function reportQuestionIssue(attemptId, questionId, reason) {
+  if (!reason || !reason.trim()) throw new Error("Provide a reason for reporting.");
+  const config = getConfig_();
+  const state = loadAttemptState_(attemptId);
+  if (!state) throw new Error("Attempt not found.");
+  const question = state.questionsInternal.find((q) => q.id === questionId);
+  if (!question) throw new Error("Question not found.");
+
+  appendAnswerLogRow_(config, {
+    attemptId: state.attemptId,
+    studentName: state.studentName,
+    workDescription: state.workDescription,
+    questionNumber: state.questionsInternal.indexOf(question) + 1,
+    totalQuestions: state.totalQuestions || state.questionsInternal.length,
+    question: question,
+    response: "",
+    evaluation: { isCorrect: false, correctAnswerText: "" },
+    reportReason: reason.trim(),
+  });
+
+  return { success: true };
+}
+
+function deleteQuestion(attemptId, questionId) {
+  const config = getConfig_();
+  const state = loadAttemptState_(attemptId);
+  if (!state) throw new Error("Attempt not found.");
+  if (!isAdminAttempt_(state)) throw new Error("Only administrator can delete questions.");
+
+  const targetIndex = state.questionsInternal.findIndex((q) => q.id === questionId);
+  if (targetIndex === -1) throw new Error("Question not found.");
+
+  markQuestionDeleted_(questionId);
+  state.questionsInternal.splice(targetIndex, 1);
+  state.answeredIds = state.answeredIds.filter((id) => id !== questionId);
+  if (state.answers) delete state.answers[questionId];
+  state.totalQuestions = state.questionsInternal.length;
+
+  updateResultsRow_(config, state, { status: state.status });
+  saveAttemptState_(attemptId, state);
+
+  return sanitizeAttemptForClient_(state);
+}
+
+function isAdminAttempt_(state) {
+  return !!(state.studentName && state.studentName.toLowerCase().trim() === "administrator");
+}
+
+function getDeletedQuestionIds_() {
+  const props = PropertiesService.getScriptProperties();
+  const raw = props.getProperty("DELETED_QUESTION_IDS");
+  if (!raw) return [];
+  try {
+    return JSON.parse(raw);
+  } catch (e) {
+    return [];
+  }
+}
+
+function markQuestionDeleted_(questionId) {
+  const props = PropertiesService.getScriptProperties();
+  const existing = getDeletedQuestionIds_();
+  if (existing.indexOf(questionId) === -1) {
+    existing.push(questionId);
+    props.setProperty("DELETED_QUESTION_IDS", JSON.stringify(existing));
+  }
 }

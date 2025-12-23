@@ -4,15 +4,7 @@
     <base target="_top" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <style>
-      :root {
-        --bg: #0b1220;
-        --card: #121a2a;
-        --muted: #9fb1d1;
-        --text: #e8eefc;
-        --accent: #60a5fa;
-        --good: #34d399;
-        --bad: #fb7185;
-      }
+      :root { --bg: #0b1220; --card: #121a2a; --muted: #9fb1d1; --text: #e8eefc; --accent: #60a5fa; --good: #34d399; --bad: #fb7185; }
       * { box-sizing: border-box; }
       body {
         margin: 0;
@@ -55,11 +47,11 @@
         color: var(--text);
         border: 1px solid rgba(255, 255, 255, 0.16);
       }
-      .btn.danger {
-        background: rgba(251, 113, 133, 0.2);
-        color: var(--text);
-        border: 1px solid rgba(251, 113, 133, 0.35);
-      }
+        .btn.danger {
+          background: rgba(251, 113, 133, 0.2);
+          color: var(--text);
+          border: 1px solid rgba(251, 113, 133, 0.35);
+        }
       .btn:disabled { opacity: 0.55; cursor: not-allowed; }
       .hidden { display: none !important; }
       .meta { color: var(--muted); font-size: 13px; }
@@ -86,6 +78,7 @@
       }
       .qprompt { font-size: 18px; margin: 10px 0 10px; line-height: 1.35; }
       .choices { display: grid; gap: 8px; margin: 10px 0 12px; }
+      #questionArea { position: relative; }
       .choice {
         display: flex;
         gap: 10px;
@@ -106,13 +99,29 @@
       }
       .feedback.good { border-color: rgba(52, 211, 153, 0.35); }
       .feedback.bad { border-color: rgba(251, 113, 133, 0.35); }
+      .saving-overlay {
+        position: absolute;
+        inset: 60px 0 0;
+        background: rgba(6, 17, 31, 0.9);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        color: var(--text);
+        border-radius: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        padding: 10px;
+        z-index: 5;
+      }
+      .saving-overlay.hidden { display: none !important; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
     </style>
   </head>
   <body>
     <div class="wrap">
       <div class="title" id="appTitle">Quiz</div>
-
       <div class="card" id="setupCard">
         <div class="row">
           <div style="flex: 1 1 260px">
@@ -120,7 +129,7 @@
             <input id="studentName" type="text" autocomplete="name" />
           </div>
           <div style="flex: 2 1 420px">
-            <label for="workDesc">What are you working on today?</label>
+            <label for="workDesc">What is your job on the team?</label>
             <textarea id="workDesc"></textarea>
           </div>
         </div>
@@ -148,6 +157,7 @@
         <div id="questionArea">
           <div class="qcat" id="qCategory"></div>
           <div class="qprompt" id="qPrompt"></div>
+          <div class="meta" id="questionCounter"></div>
 
           <div class="choices hidden" id="choices"></div>
 
@@ -157,12 +167,20 @@
           </div>
 
           <div style="display: flex; gap: 10px; margin-top: 12px; align-items: center">
-            <button class="btn" id="submitBtn">Submit answer</button>
+            <button class="btn secondary" id="prevBtn">Previous</button>
             <button class="btn secondary hidden" id="nextBtn">Next</button>
+          </div>
+          <div style="display: flex; gap: 10px; margin-top: 10px; align-items: center">
+            <button class="btn" id="submitBtn">Submit answer</button>
+            <button class="btn secondary" id="reportBtn">Report issue with question</button>
+            <button class="btn danger hidden" id="deleteBtn">Delete question</button>
             <div class="meta" id="submitMeta"></div>
           </div>
 
           <div class="feedback hidden" id="feedback"></div>
+          <div class="saving-overlay hidden" id="savingOverlay">
+            <div>Please wait… saving your answer</div>
+          </div>
         </div>
       </div>
     </div>
@@ -173,6 +191,10 @@
 
       let attempt = null;
       let currentIndex = 0;
+      let pendingSubmissions = {};
+      let autoNextTimeout = null;
+      let defaultBodyBackground = "";
+      let isAdmin = false;
 
       function setMeta(el, text) {
         el.textContent = text || "";
@@ -195,55 +217,187 @@
           .replaceAll("'", "&#039;");
       }
 
+      function flashGreenAndContinue(callback) {
+        if (!document.body) {
+          callback && callback();
+          return;
+        }
+        document.body.style.background = "#0f7d3a";
+        if (autoNextTimeout) {
+          clearTimeout(autoNextTimeout);
+        }
+        autoNextTimeout = setTimeout(() => {
+          document.body.style.background = defaultBodyBackground;
+          callback && callback();
+        }, 320);
+      }
+
       function renderCounts(counts) {
         const pct = (counts.percentCorrect ?? 0).toFixed(1);
         $("scoreLine").textContent =
-          `Answered: ${counts.answered}/${counts.totalQuestions} · ` +
-          `Correct: ${counts.correct}/${counts.gradedAnswered} · %: ${pct}`;
-
-        $("statusLine").textContent = `${attempt.studentName} · Attempt ${attempt.attemptId.slice(0, 8)}…`;
+          `Answered: ${counts.answered}/${counts.totalQuestions} | Correct: ${counts.correct}/${counts.gradedAnswered} | %: ${pct}`;
+        if (attempt) {
+          $("statusLine").textContent = `${attempt.studentName} - Attempt ${attempt.attemptId.slice(0, 8)}...`;
+        }
         $("progressBar").style.width = `${Math.round((counts.answered / counts.totalQuestions) * 100)}%`;
       }
 
+      function goToQuestion(index) {
+        if (!attempt || !attempt.questions || !attempt.questions.length) return;
+        currentIndex = Math.max(0, Math.min(index, attempt.questions.length - 1));
+        renderQuestion();
+      }
+
+      function updateNavigationButtons() {
+        const prevBtn = $("prevBtn");
+        prevBtn.disabled = !attempt || currentIndex === 0;
+      }
+
       function renderQuestion() {
-        const q = attempt.questions[currentIndex];
-        if (!q) return;
-
-        $("qCategory").textContent = q.category.replaceAll("_", " ");
-        $("qPrompt").textContent = q.prompt;
-        hide($("feedback"));
-        setMeta($("submitMeta"), "");
-        hide($("nextBtn"));
-        show($("submitBtn"));
-
-        if (q.type === "short_answer") {
-          hide($("choices"));
-          show($("shortAnswerWrap"));
-          $("shortAnswer").value = "";
+        if (!attempt || !attempt.questions || !attempt.questions.length) return;
+        if (currentIndex >= attempt.questions.length) {
+          finalize("completed");
           return;
         }
 
-        hide($("shortAnswerWrap"));
-        show($("choices"));
-        $("choices").innerHTML = "";
+        $("reportBtn").disabled = false;
 
-        q.choices.forEach((choiceText, idx) => {
-          const inputId = `c_${q.id}_${idx}`;
-          const label = document.createElement("label");
-          label.className = "choice";
-          label.htmlFor = inputId;
-          label.innerHTML =
-            `<input type="radio" name="choice" id="${inputId}" value="${idx}">` +
-            `<div>${escapeHtml(choiceText)}</div>`;
-          $("choices").appendChild(label);
-        });
+        const q = attempt.questions[currentIndex];
+        const answeredData = attempt.answers ? attempt.answers[q.id] : null;
+        const answeredCorrect = answeredData && answeredData.isCorrect;
+
+        $("questionCounter").textContent = `Question ${currentIndex + 1} of ${attempt.questions.length}`;
+        updateNavigationButtons();
+        hide($("feedback"));
+        setMeta($("submitMeta"), "");
+
+        $("qCategory").textContent = q.category.replaceAll("_", " ");
+        $("qPrompt").textContent = q.prompt;
+
+        const canGoNext = currentIndex < attempt.questions.length - 1;
+        const showNextButton = answeredData && canGoNext;
+        const pendingHere = !!pendingSubmissions[q.id];
+
+        if (q.type === "short_answer") {
+          show($("shortAnswerWrap"));
+          hide($("choices"));
+          $("shortAnswer").value = answeredData ? answeredData.response : "";
+          $("shortAnswer").disabled = answeredCorrect || pendingHere;
+          if (answeredData) {
+            const kind = answeredCorrect ? "good" : "bad";
+            const message = answeredCorrect
+              ? "Already answered correctly."
+              : `Already answered. Correct answer: <span class="mono">${escapeHtml(
+                  answeredData.correctAnswerText,
+                )}</span>.`;
+            setFeedback(kind, message);
+          }
+          $("submitBtn").style.display = answeredCorrect || pendingHere ? "none" : "inline-flex";
+          if (pendingHere) {
+            setMeta($("submitMeta"), "Saving your previous answer...");
+          }
+        } else {
+          hide($("shortAnswerWrap"));
+          show($("choices"));
+          $("choices").innerHTML = "";
+          q.choices.forEach((choiceText, idx) => {
+            const inputId = `c_${q.id}_${idx}`;
+            const label = document.createElement("label");
+            label.className = "choice";
+            label.htmlFor = inputId;
+            const checked = answeredData && answeredData.response === String(idx);
+            label.innerHTML =
+              `<input type="radio" name="choice" id="${inputId}" value="${idx}" ${checked ? "checked" : ""}>` +
+              `<div>${escapeHtml(choiceText)}</div>`;
+            $("choices").appendChild(label);
+            const input = label.querySelector("input");
+            if (answeredCorrect || pendingHere) {
+              input.disabled = true;
+            }
+          });
+
+          if (answeredData && answeredData.graded) {
+            setFeedback(
+              answeredData.isCorrect ? "good" : "bad",
+              answeredData.isCorrect
+                ? "Already answered correctly."
+                : `Already answered. Correct answer: <span class="mono">${escapeHtml(
+                    answeredData.correctAnswerText,
+                  )}</span>.`,
+            );
+          } else if (answeredData) {
+            setFeedback("good", "Already answered.");
+          }
+          $("submitBtn").style.display = "none";
+          if (pendingHere) {
+            setMeta($("submitMeta"), "Saving your previous answer...");
+          }
+        }
+
+        if (isAdmin) {
+          show($("deleteBtn"));
+        } else {
+          hide($("deleteBtn"));
+        }
+      }
+
+      function handleChoiceChange() {
+        if (!attempt) return;
+        const q = attempt.questions[currentIndex];
+        if (!q || q.type === "short_answer") return;
+        const answeredData = attempt.answers ? attempt.answers[q.id] : null;
+        if (answeredData && answeredData.isCorrect) return;
+        if (pendingSubmissions[q.id]) return;
+        submitCurrentAnswer();
       }
 
       function getResponseForCurrentQuestion() {
         const q = attempt.questions[currentIndex];
+        if (!q) return null;
         if (q.type === "short_answer") return $("shortAnswer").value;
         const checked = document.querySelector("input[name='choice']:checked");
         return checked ? checked.value : null;
+      }
+
+      function lockQuestionControls(questionId, locked) {
+        if (!attempt) return;
+        const q = attempt.questions[currentIndex];
+        if (!q || q.id !== questionId) return;
+        const answeredData = attempt.answers ? attempt.answers[q.id] : null;
+        const answeredCorrect = answeredData && answeredData.isCorrect;
+        if (q.type === "short_answer") {
+          $("shortAnswer").disabled = answeredCorrect || locked;
+        } else {
+          document.querySelectorAll("#choices input").forEach((input) => {
+            input.disabled = answeredCorrect || locked;
+          });
+        }
+        $("submitBtn").disabled = answeredCorrect || locked;
+      }
+
+      function toggleSavingOverlay(show) {
+        const overlay = $("savingOverlay");
+        if (!overlay) return;
+        if (show) {
+          overlay.classList.remove("hidden");
+        } else {
+          overlay.classList.add("hidden");
+        }
+      }
+
+      function gradeLocally(question, response) {
+        if (!question || question.graded === false) return null;
+        if (question.type === "multiple_choice" || question.type === "true_false") {
+          const selectedIndex = Number(response);
+          const correctIndex = Number(question.correctIndex);
+          const isCorrect = selectedIndex === correctIndex;
+          const correctAnswerText =
+            question.choices && question.choices[correctIndex]
+              ? question.choices[correctIndex]
+              : "";
+          return { isCorrect: isCorrect, correctAnswerText: correctAnswerText };
+        }
+        return null;
       }
 
       function setFeedback(kind, html) {
@@ -262,17 +416,21 @@
         }
 
         $("startBtn").disabled = true;
-        setMeta($("setupMeta"), "Starting…");
+        setMeta($("setupMeta"), "Starting...");
 
         google.script.run
           .withSuccessHandler((a) => {
             attempt = a;
+            isAdmin = attempt.studentName && attempt.studentName.toLowerCase().trim() === "administrator";
             localStorage.setItem(storageKey, a.attemptId);
+            pendingSubmissions = {};
+            toggleSavingOverlay(false);
             currentIndex = a.counts.answered || 0;
             hide($("setupCard"));
             show($("quizCard"));
             renderCounts(a.counts);
             renderQuestion();
+            show($("resumeBtn"));
             $("startBtn").disabled = false;
             setMeta($("setupMeta"), "");
           })
@@ -288,11 +446,14 @@
         if (!attemptId) return;
 
         $("resumeBtn").disabled = true;
-        setMeta($("setupMeta"), "Resuming…");
+        setMeta($("setupMeta"), "Resuming...");
 
         google.script.run
           .withSuccessHandler((a) => {
             attempt = a;
+            isAdmin = attempt.studentName && attempt.studentName.toLowerCase().trim() === "administrator";
+            pendingSubmissions = {};
+            toggleSavingOverlay(false);
             currentIndex = a.counts.answered || 0;
             hide($("setupCard"));
             show($("quizCard"));
@@ -309,6 +470,7 @@
       }
 
       function submitCurrentAnswer() {
+        if (!attempt) return;
         const q = attempt.questions[currentIndex];
         const resp = getResponseForCurrentQuestion();
         if (resp === null || resp === undefined || resp === "") {
@@ -316,50 +478,126 @@
           return;
         }
 
-        $("submitBtn").disabled = true;
-        setMeta($("submitMeta"), "Saving…");
+        const localEvaluation = gradeLocally(q, resp);
+        const shouldAutoAdvanceNow = !!(localEvaluation && localEvaluation.isCorrect && q.graded);
+
+        $("reportBtn").disabled = true;
+        setMeta($("submitMeta"), "Saving...");
+
+        const currentQuestionIndex = currentIndex;
+        const hasNextQuestion = currentQuestionIndex + 1 < attempt.questions.length;
+        pendingSubmissions[q.id] = {
+          questionId: q.id,
+          prevIndex: currentQuestionIndex,
+          advanced: shouldAutoAdvanceNow && hasNextQuestion,
+          autoAdvanced: shouldAutoAdvanceNow,
+        };
+
+        lockQuestionControls(q.id, true);
+
+        if (shouldAutoAdvanceNow) {
+          setFeedback("good", "Correct.");
+          flashGreenAndContinue();
+        } else if (localEvaluation && q.graded) {
+          setFeedback(
+            "bad",
+            `Incorrect. Correct answer: <span class="mono">${escapeHtml(localEvaluation.correctAnswerText)}</span>`,
+          );
+        } else if (localEvaluation && localEvaluation.correctAnswerText === "" && !q.graded) {
+          setFeedback("good", "Saved (not graded).");
+        }
+
+        const showOverlay = !!(localEvaluation && q.graded && !shouldAutoAdvanceNow);
+        toggleSavingOverlay(showOverlay);
+
+        if (shouldAutoAdvanceNow && hasNextQuestion) {
+          goToQuestion(currentQuestionIndex + 1);
+        }
 
         google.script.run
           .withSuccessHandler((r) => {
+            const submission = pendingSubmissions[q.id];
+            delete pendingSubmissions[q.id];
+            const recorded = {
+              response: String(resp || ""),
+              graded: r.graded,
+              isCorrect: r.isCorrect,
+              correctAnswerText: r.correctAnswerText || "",
+            };
+            attempt.answers = attempt.answers || {};
+            attempt.answers[q.id] = recorded;
+
             attempt.counts = r.counts;
             renderCounts(r.counts);
-
-            const kind = r.graded ? (r.isCorrect ? "good" : "bad") : "";
-            const main = r.graded
+            const message = r.graded
               ? r.isCorrect
                 ? "Correct."
                 : `Incorrect. Correct answer: <span class="mono">${escapeHtml(r.correctAnswerText)}</span>`
               : "Saved (not graded).";
-            const extra = r.explanation
-              ? `<div class="meta" style="margin-top:6px">${escapeHtml(r.explanation)}</div>`
-              : "";
+            const showFeedbackHere = submission && currentIndex === submission.prevIndex;
+            if (showFeedbackHere) {
+              setFeedback(r.graded ? (r.isCorrect ? "good" : "bad") : "", message);
+            } else {
+              hide($("feedback"));
+            }
 
-            setFeedback(kind, main + extra);
-            hide($("submitBtn"));
-            show($("nextBtn"));
+            const shouldFlashFromServer =
+              r.graded && r.isCorrect && !(submission && submission.autoAdvanced);
+            if (shouldFlashFromServer) {
+              const shouldAdvanceAfterFlash = !(submission && submission.advanced);
+              flashGreenAndContinue(() => {
+                if (shouldAdvanceAfterFlash) nextQuestion();
+              });
+            }
+
+            if (r.graded && r.isCorrect && submission && !submission.advanced && !shouldFlashFromServer) {
+              nextQuestion();
+            }
+
             setMeta($("submitMeta"), "");
-            $("submitBtn").disabled = false;
+            $("reportBtn").disabled = false;
+            toggleSavingOverlay(false);
+            lockQuestionControls(q.id, false);
           })
-          .withFailureHandler((e) => {
-            $("submitBtn").disabled = false;
+            .withFailureHandler((e) => {
+            const submission = pendingSubmissions[q.id];
+            delete pendingSubmissions[q.id];
+            if (submission) {
+              goToQuestion(submission.prevIndex);
+            }
+            $("reportBtn").disabled = false;
             setMeta($("submitMeta"), e.message || String(e));
+            toggleSavingOverlay(false);
+            lockQuestionControls(q.id, false);
           })
           .submitAnswer(attempt.attemptId, q.id, resp);
       }
 
       function nextQuestion() {
-        currentIndex += 1;
-        if (currentIndex >= attempt.questions.length) {
+        cancelAutoNext();
+        if (!attempt) return;
+        if (currentIndex + 1 >= attempt.questions.length) {
           finalize("completed");
           return;
         }
-        renderQuestion();
+        goToQuestion(currentIndex + 1);
+      }
+
+      function cancelAutoNext() {
+        if (autoNextTimeout) {
+          clearTimeout(autoNextTimeout);
+          autoNextTimeout = null;
+          document.body.style.background = defaultBodyBackground;
+        }
       }
 
       function finalize(status) {
+        cancelAutoNext();
+        pendingSubmissions = {};
+        toggleSavingOverlay(false);
         $("quitBtn").disabled = true;
         $("restartBtn").disabled = true;
-        setMeta($("submitMeta"), "Finalizing…");
+        setMeta($("submitMeta"), "Finalizing...");
 
         google.script.run
           .withSuccessHandler((r) => {
@@ -385,7 +623,56 @@
           .finalizeAttempt(attempt.attemptId, status);
       }
 
+      function reportQuestion() {
+        if (!attempt) return;
+        const reason = prompt("Describe what is confusing or incorrect about this question:");
+        if (!reason || !reason.trim()) return;
+        $("reportBtn").disabled = true;
+        setMeta($("submitMeta"), "Logging the issue...");
+
+        const q = attempt.questions[currentIndex];
+        google.script.run
+          .withSuccessHandler(() => {
+            setMeta($("submitMeta"), "Thanks - the issue was recorded.");
+            $("reportBtn").disabled = false;
+          })
+          .withFailureHandler((e) => {
+            setMeta($("submitMeta"), e.message || String(e));
+            $("reportBtn").disabled = false;
+          })
+          .reportQuestionIssue(attempt.attemptId, q.id, reason);
+      }
+
+      function deleteCurrentQuestion() {
+        if (!attempt) return;
+        if (!confirm("Remove this question from the database for future attempts?")) return;
+        $("deleteBtn").disabled = true;
+        setMeta($("submitMeta"), "Removing question...");
+
+        const q = attempt.questions[currentIndex];
+        google.script.run
+          .withSuccessHandler((updated) => {
+            attempt = updated;
+            if (!attempt.questions.length) {
+              finalize("completed");
+              return;
+            }
+            currentIndex = Math.min(currentIndex, attempt.questions.length - 1);
+            renderCounts(attempt.counts);
+            renderQuestion();
+            setMeta($("submitMeta"), "Question removed.");
+            $("deleteBtn").disabled = false;
+          })
+          .withFailureHandler((e) => {
+            setMeta($("submitMeta"), e.message || String(e));
+            $("deleteBtn").disabled = false;
+          })
+          .deleteQuestion(attempt.attemptId, q.id);
+      }
+
       function restart() {
+        cancelAutoNext();
+        pendingSubmissions = {};
         localStorage.removeItem(storageKey);
         attempt = null;
         currentIndex = 0;
@@ -393,9 +680,13 @@
         show($("setupCard"));
         setMeta($("setupMeta"), "");
         hide($("resumeBtn"));
+        toggleSavingOverlay(false);
       }
 
       function init() {
+        defaultBodyBackground = getComputedStyle(document.body).background;
+        document.body.style.transition = "background 0.3s ease";
+
         google.script.run
           .withSuccessHandler((config) => {
             $("appTitle").textContent = config.title;
@@ -407,10 +698,16 @@
         $("resumeBtn").addEventListener("click", resumeSavedAttempt);
         $("submitBtn").addEventListener("click", submitCurrentAnswer);
         $("nextBtn").addEventListener("click", nextQuestion);
+        $("prevBtn").addEventListener("click", () => goToQuestion(currentIndex - 1));
+        $("reportBtn").addEventListener("click", reportQuestion);
+        $("deleteBtn").addEventListener("click", deleteCurrentQuestion);
         $("quitBtn").addEventListener("click", () => finalize("quit"));
         $("restartBtn").addEventListener("click", restart);
+        $("choices").addEventListener("change", handleChoiceChange);
 
-        if (localStorage.getItem(storageKey)) show($("resumeBtn"));
+        if (localStorage.getItem(storageKey)) {
+          show($("resumeBtn"));
+        }
       }
 
       init();

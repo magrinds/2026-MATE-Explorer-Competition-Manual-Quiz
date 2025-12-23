@@ -1,6 +1,3 @@
-const RESULTS_SHEET_NAME = "Results";
-const ANSWERLOG_SHEET_NAME = "Answer Log";
-
 function setupSheets_(config) {
   const results = SpreadsheetApp.openById(config.resultsSpreadsheetId);
   getOrCreateSheet_(results, RESULTS_SHEET_NAME, [
@@ -32,6 +29,7 @@ function setupSheets_(config) {
     "Correct Answer",
     "Correct?",
     "Graded?",
+    "Report Reason",
   ]);
 }
 
@@ -74,6 +72,7 @@ function updateResultsRow_(config, state, opts) {
   sheet.getRange(row, 9).setValue(correct);
   sheet.getRange(row, 10).setValue(percentCorrect);
   sheet.getRange(row, 11).setValue(opts.status);
+  sheet.getRange(row, 6).setValue(state.totalQuestions || state.questionsInternal.length);
 }
 
 function appendAnswerLogRow_(config, entry) {
@@ -107,6 +106,7 @@ function appendAnswerLogRow_(config, entry) {
     evaluation.correctAnswerText || "",
     graded ? (evaluation.isCorrect ? "Y" : "N") : "",
     graded ? "Y" : "N",
+    entry.reportReason || "",
   ]);
 }
 

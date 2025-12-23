@@ -4,11 +4,14 @@ This repo contains a Google Apps Script web app that quizzes students on the **2
 
 ## What it does
 - Prompts for **student name** + **what they’re working on** (free text).
+- Prompts for **student name** + **what they’re working on** (free text).
 - Runs a **50-question** quiz randomized from a larger question bank.
 - Logs:
   - A **results row per attempt** (answered, correct, percent, status).
   - An **answer log row per question** (question, student answer, correct answer, correctness).
 - If a student quits mid-quiz, their partial score is still recorded because each answer is logged immediately.
+- Multiple-choice answers auto-submit, correct answers flash green and advance the quiz, and learners can go back to review previous questions.
+- Students can report any question for review; each report is recorded in the answer log. Administrators may delete a question from the bank while running an attempt, and that question is skipped on future quizzes.
 
 ## Files
 - `apps-script/Code.gs` – Web app endpoints (start/resume/submit/finalize), config, attempt state
@@ -40,3 +43,16 @@ To set Script Properties in Apps Script:
 1. Project Settings → Script properties → Add property
 2. Add the keys above with your spreadsheet IDs
 
+
+## Question generator
+1. Add question facts to data/question-facts.json. Each fact should include a prompt/pattern, the correct answer (or 	ruth for true/false), and any explanation or source.
+2. Run the generator from the repo root to produce a larger bank:
+   `ash
+   node scripts/question-generator.js
+   `
+   By default the script cycles through the facts and writes data/generated-questions.json with 100 safety, 50 new-for-2026, 200 mission task, and 300 general requirement questions.
+3. Override counts and output path as needed:
+   `ash
+   node scripts/question-generator.js --counts safety=120,new_2026=60 --output data/custom-bank.json
+   `
+4. Copy or import the generated JSON into your Apps Script question bank (e.g., update pps-script/QuestionBank.gs or replace questions.json) before deploying.
